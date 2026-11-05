@@ -1,4 +1,4 @@
-# Multimethod data on mental workload in pilots (fNIRS)
+# fNIRS and physiology of mental workload in pilots (Hamann et al. 2026)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -57,9 +57,10 @@ Neurophysiological (EEG, fNIRS), eye-tracking, performance, subjective and demog
 - The authors' file excluded_participants_and_blocks.txt asks to exclude block 1 of sub-Vpn01 and block 6 of sub-Vpn20 (a 2-back was performed instead of the first 3-back). Two further participants were excluded entirely by the authors and have no fNIRS file in the release..
 - The release fNIRS readme states that the stimuli in the SNIRF files do not match those in the authors' processed fnirs_data.mat, because the stimuli were edited by hand..
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks (version 1.0.2)
 
 - sourcedata/osf_yxrke/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
 - sourcedata/paper/10.3389_fphys.2026.1893570.pdf: open-access PDF of the paper (CC-BY).
