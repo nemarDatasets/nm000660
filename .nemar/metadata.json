@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Rankova, Elena": {},
+    "Carstengerdes, Nils": {},
+    "Hamann, Anneke": {
+      "orcid": "0000-0001-6312-5116"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/yxrke",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fphys.2026.1893570",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000660",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000660",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Multimethod data on mental workload in pilots (fNIRS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "104 MB (15 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "fNIRS recordings from 14 male pilots performing an n-back mental workload task, converted to BIDS-NIRS (SNIRF) from a public OSF release. The original multimethod study combined EEG, fNIRS, eye-tracking, performance, subjective and demographic measures to examine physiological parameters of mental workload in the cockpit. This copy contains continuous-wave raw intensity data at 760 and 850 nm recorded with a NIRx device, with event markers for each run.",
+  "methods_description": "Continuous-wave fNIRS recorded with a NIRx system at 760 and 850 nm during an n-back task (SNIRF dataType 1, raw CW intensity). Files were converted to BIDS-NIRS without filtering, resampling or rescaling. Optode positions come from the source files. 1572 events were recorded across all runs.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "mental workload"
+    },
+    {
+      "term": "pilots"
+    },
+    {
+      "term": "n-back task"
+    },
+    {
+      "term": "aviation"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
+  "source_hash": "2db2fb7ca7d022961da9c4d1973e67da8297e681330faa6a6f6afcca284c2faa"
+}
