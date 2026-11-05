@@ -1,0 +1,10 @@
+{
+  "TaskName": "nback",
+  "SamplingFrequency": 10.1725,
+  "NIRSChannelCount": 50,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 15,
+  "RecordingDuration": 4411.98,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH"
+}
