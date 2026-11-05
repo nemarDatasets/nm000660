@@ -1,0 +1,20 @@
+{
+ "task": "nback",
+ "participants_csv": {
+  "path": "Demographics_performance_subjective/Demographics_Performance_Subjective.zip!Demographics_Performance_Subjective.csv",
+  "id_col": "Vpn",
+  "id_regex": "(Vpn\\d+)",
+  "cols": {
+   "Alter": "age"
+  }
+ },
+ "participants_note": [
+  "age is taken from the release table Demographics_Performance_Subjective.csv (column Alter). The paper reports that all participants were male; sex and handedness are coded numerically in the release table without a codebook and are not copied."
+ ],
+ "known_gaps": [
+  "The authors' file excluded_participants_and_blocks.txt asks to exclude block 1 of sub-Vpn01 and block 6 of sub-Vpn20 (a 2-back was performed instead of the first 3-back). Two further participants were excluded entirely by the authors and have no fNIRS file in the release.",
+  "The release fNIRS readme states that the stimuli in the SNIRF files do not match those in the authors' processed fnirs_data.mat, because the stimuli were edited by hand."
+ ],
+ "events_note": "trial_type is the NIRx trigger code stored in the source SNIRF (1, 2, 8, 128); the release does not define the codes. The recordings contain 8 n-back blocks (0- to 3-back, two presentations each). Durations are the 10 s stored in the SNIRF stim data, not measured block lengths.",
+ "not_converted_note": "Raw EEG (BrainVision) for 16 participants, eye-tracking exports, demographic/performance/subjective tables and the authors' processed fNIRS MATLAB file stay in the source release."
+}

@@ -1,0 +1,368 @@
+{
+ "id": "osf_yxrke",
+ "n_files": 14,
+ "checked": 14,
+ "files": [
+  {
+   "file": "sub-Vpn01/nirs/sub-Vpn01_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666668,
+   "n_times": 46445,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 113,
+   "annotations": 113,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.33435866000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn02/nirs/sub-Vpn02_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666668,
+   "n_times": 44627,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 112,
+   "annotations": 112,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1533642
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn03/nirs/sub-Vpn03_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666668,
+   "n_times": 45197,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 112,
+   "annotations": 112,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.11344101
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn04/nirs/sub-Vpn04_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666668,
+   "n_times": 44555,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 113,
+   "annotations": 113,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.264737585
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn05/nirs/sub-Vpn05_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666668,
+   "n_times": 43686,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 112,
+   "annotations": 112,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.22676424
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn06/nirs/sub-Vpn06_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666668,
+   "n_times": 41027,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 112,
+   "annotations": 112,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.104011705
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn08/nirs/sub-Vpn08_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666668,
+   "n_times": 47763,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 112,
+   "annotations": 112,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08401912
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn11/nirs/sub-Vpn11_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666666,
+   "n_times": 46178,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 112,
+   "annotations": 112,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2359935
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn14/nirs/sub-Vpn14_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666668,
+   "n_times": 39400,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 112,
+   "annotations": 112,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.003804455
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn16/nirs/sub-Vpn16_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666666,
+   "n_times": 44881,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 112,
+   "annotations": 112,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.218975255
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn17/nirs/sub-Vpn17_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666666,
+   "n_times": 44022,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 112,
+   "annotations": 112,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.209058275
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn18/nirs/sub-Vpn18_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666668,
+   "n_times": 45084,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 114,
+   "annotations": 114,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.187555215
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn19/nirs/sub-Vpn19_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666668,
+   "n_times": 44867,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 112,
+   "annotations": 112,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28697233
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-Vpn20/nirs/sub-Vpn20_task-nback_nirs.snirf",
+   "warnings": [],
+   "n_ch": 50,
+   "types": {
+    "fnirs_cw_amplitude": 50
+   },
+   "n_fnirs": 50,
+   "sfreq": 10.172526041666668,
+   "n_times": 40953,
+   "sidecar_sfreq": 10.1725,
+   "sfreq_match": true,
+   "events_tsv": 112,
+   "annotations": 112,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.08419460000000001
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 700
+ },
+ "sfreqs": [
+  10.172526041666666,
+  10.172526041666668
+ ],
+ "annotations_total": 1572,
+ "verdict": "LOAD_OK",
+ "seconds": 5.6
+}

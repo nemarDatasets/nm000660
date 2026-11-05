@@ -1,0 +1,15 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-Vpn01/nirs/sub-Vpn01_task-nback_nirs.snirf	Vpn01	50	1a6e71458d07	0.973551	0.126274	0.0	0.0	0.0	-1.94035	0.06	0.68	1.39
+sub-Vpn02/nirs/sub-Vpn02_task-nback_nirs.snirf	Vpn02	50	1a6e71458d07	0.975062	0.12728	0.0	0.0	0.0	-2.09494	0.09	0.71	0.6
+sub-Vpn03/nirs/sub-Vpn03_task-nback_nirs.snirf	Vpn03	50	1a6e71458d07	0.965241	0.00387795	0.0	0.0	0.0	-2.34211	-0.11	-2.5	-0.66
+sub-Vpn04/nirs/sub-Vpn04_task-nback_nirs.snirf	Vpn04	50	1a6e71458d07	0.991368	0.102168	0.0	0.0	0.0	-2.26154	0.41	0.06	-0.25
+sub-Vpn05/nirs/sub-Vpn05_task-nback_nirs.snirf	Vpn05	50	1a6e71458d07	0.956579	0.0743713	0.0	0.0	0.0	-2.18624	-0.28	-0.67	0.14
+sub-Vpn06/nirs/sub-Vpn06_task-nback_nirs.snirf	Vpn06	50	1a6e71458d07	0.977378	0.0356096	0.0	0.0	0.0	-2.34692	0.13	-1.67	-0.69
+sub-Vpn08/nirs/sub-Vpn08_task-nback_nirs.snirf	Vpn08	50	1a6e71458d07	0.963859	0.0776937	0.0	0.0	0.0	-2.23916	-0.14	-0.58	-0.14
+sub-Vpn11/nirs/sub-Vpn11_task-nback_nirs.snirf	Vpn11	50	1a6e71458d07	0.969275	0.0531241	0.0	0.0	0.0	-1.90581	-0.03	-1.22	1.57
+sub-Vpn14/nirs/sub-Vpn14_task-nback_nirs.snirf	Vpn14	50	1a6e71458d07	0.858741	0.022506	0.0	0.0	0.0	-3.35852	-2.24	-2.02	-5.86
+sub-Vpn16/nirs/sub-Vpn16_task-nback_nirs.snirf	Vpn16	50	1a6e71458d07	0.983656	0.110291	0.0	0.0	0.0	-2.1013	0.26	0.27	0.57
+sub-Vpn17/nirs/sub-Vpn17_task-nback_nirs.snirf	Vpn17	50	1a6e71458d07	0.949425	0.0979071	0.0	0.0	0.0	-2.33006	-0.43	-0.06	-0.6
+sub-Vpn18/nirs/sub-Vpn18_task-nback_nirs.snirf	Vpn18	50	1a6e71458d07	0.967679	0.171474	0.0	0.0	0.0	-2.04603	-0.06	1.86	0.85
+sub-Vpn19/nirs/sub-Vpn19_task-nback_nirs.snirf	Vpn19	50	1a6e71458d07	0.977461	0.112159	0.0	0.0	0.0	-2.03408	0.14	0.32	0.91
+sub-Vpn20/nirs/sub-Vpn20_task-nback_nirs.snirf	Vpn20	50	1a6e71458d07	0.972082	0.103994	0.0	0.0	0.0	-2.73714	0.03	0.1	-2.68
