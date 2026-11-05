@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS and physiology of mental workload in pilots (Hamann et al. 2026)",
+  "description": "This dataset contains fNIRS recordings from 14 male pilots performing an n-back task to examine physiological correlates of mental workload in the cockpit. It is a BIDS-NIRS (SNIRF) conversion of a public multimethod release that also includes EEG, eye-tracking, performance, subjective and demographic data. The NIRx continuous-wave recordings use wavelengths of 760 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm while participants performed n-back task blocks. The raw CW intensity data were converted to SNIRF without filtering, resampling or rescaling, and 1572 task events were retained.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Rankova, Elena": {},
     "Carstengerdes, Nils": {},
@@ -8,6 +13,31 @@
       "orcid": "0000-0001-6312-5116"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "mental workload"
+    },
+    {
+      "term": "pilots"
+    },
+    {
+      "term": "n-back task"
+    },
+    {
+      "term": "cockpit"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "multimethod physiological measurement"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/yxrke",
@@ -30,45 +60,25 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Multimethod data on mental workload in pilots (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "104 MB (15 files)"
+    "3.15 GB (25 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "description": "fNIRS recordings from 14 male pilots performing an n-back mental workload task, converted to BIDS-NIRS (SNIRF) from a public OSF release. The original multimethod study combined EEG, fNIRS, eye-tracking, performance, subjective and demographic measures to examine physiological parameters of mental workload in the cockpit. This copy contains continuous-wave raw intensity data at 760 and 850 nm recorded with a NIRx device, with event markers for each run.",
-  "methods_description": "Continuous-wave fNIRS recorded with a NIRx system at 760 and 850 nm during an n-back task (SNIRF dataType 1, raw CW intensity). Files were converted to BIDS-NIRS without filtering, resampling or rescaling. Optode positions come from the source files. 1572 events were recorded across all runs.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "mental workload"
-    },
-    {
-      "term": "pilots"
-    },
-    {
-      "term": "n-back task"
-    },
-    {
-      "term": "aviation"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "2db2fb7ca7d022961da9c4d1973e67da8297e681330faa6a6f6afcca284c2faa"
+  "source_hash": "55783ae0628844b7b3902bddfb7842d9ec23c95fb913d0be458c0fa0e79b74ff"
 }
