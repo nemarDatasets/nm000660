@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and physiology of mental workload in pilots (Hamann et al. 2026)",
-  "description": "This dataset contains fNIRS recordings from 14 male pilots performing an n-back task to examine physiological correlates of mental workload in the cockpit. It is a BIDS-NIRS (SNIRF) conversion of a public multimethod release that also includes EEG, eye-tracking, performance, subjective and demographic data. The NIRx continuous-wave recordings use wavelengths of 760 and 850 nm.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm while participants performed n-back task blocks. The raw CW intensity data were converted to SNIRF without filtering, resampling or rescaling, and 1572 task events were retained.",
+  "description": "This dataset contains simultaneous fNIRS and EEG recordings from 14 male pilots performing an n-back task, collected to examine physiological indicators of mental workload in the cockpit. fNIRS data are stored as raw continuous-wave intensity in SNIRF format (760 and 850 nm, NIRx), and raw BrainVision EEG recordings (500 Hz) are included for the same subjects. It is a BIDS-NIRS conversion of a public multimethod release that also includes eye-tracking, performance and subjective measures.",
+  "methods_description": "fNIRS was recorded with a NIRx continuous-wave device at 760 and 850 nm during an n-back task. EEG was recorded with a wireless BrainVision amplifier at 500 Hz without a hardware high-pass filter, with a built-in accelerometer. EEG stimulus markers were synchronised to the fNIRS event onsets.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,6 +18,9 @@
       "term": "fNIRS"
     },
     {
+      "term": "EEG"
+    },
+    {
       "term": "mental workload"
     },
     {
@@ -27,15 +30,12 @@
       "term": "n-back task"
     },
     {
-      "term": "cockpit"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "multimethod physiological measurement"
+      "term": "Aviation"
     }
   ],
   "related_identifiers": [
@@ -61,14 +61,16 @@
     }
   ],
   "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
+    "eeg",
     "nirs"
   ],
   "sizes": [
-    "3.15 GB (25 files)"
+    "7.07 GB (39 files)"
   ],
   "formats": [
+    ".eeg",
     ".json",
     ".md",
     ".pdf",
@@ -78,7 +80,9 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".zip"
   ],
-  "source_hash": "55783ae0628844b7b3902bddfb7842d9ec23c95fb913d0be458c0fa0e79b74ff"
+  "source_hash": "2b61b529246e824022cde23ce85006e97e2aa8cf3345523a372c9645e48241b1"
 }
