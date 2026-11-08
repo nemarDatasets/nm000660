@@ -1,3 +1,5 @@
+1.0.3
+  - Added EEG: 14 raw BrainVision recordings (14 subjects, one per fNIRS run) under sub-*/eeg/, copied from EEG/EEG_raw_data.zip with the marker timestamp reduced to year-month-01; events from the BrainVision markers; code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 1.0.2
   - sourcedata/osf_yxrke/ unchanged (9 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.

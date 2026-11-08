@@ -1,0 +1,788 @@
+{
+ "modality": "EEG",
+ "date_policy": "month",
+ "line_noise_decision": {
+  "value": 50,
+  "per_recording": [
+   {
+    "ratio_50": 6.42,
+    "ratio_60": 0.96
+   },
+   {
+    "ratio_50": 57.6,
+    "ratio_60": 3.35
+   },
+   {
+    "ratio_50": 2.29,
+    "ratio_60": 0.91
+   }
+  ]
+ },
+ "skipped": [
+  {
+   "source": "EEG/EEG_raw_data.zip!12.vhdr",
+   "reason": "participant not in the deposit (excluded entirely by the authors, no fNIRS file in the release)"
+  },
+  {
+   "source": "EEG/EEG_raw_data.zip!15.vhdr",
+   "reason": "participant not in the deposit (excluded entirely by the authors, no fNIRS file in the release)"
+  }
+ ],
+ "summary": {
+  "n": 14,
+  "subjects": 14,
+  "sync": {
+   "shared": 11,
+   "none": 1,
+   "partial": 2
+  },
+  "types": {
+   "eeg": 448,
+   "misc": 42
+  },
+  "hours": 16.71,
+  "eeg_median_abs_uV_range": [
+   4664.978,
+   12417.194
+  ],
+  "eeg_median_abs_dev_uV_range": [
+   17.171,
+   72.225
+  ],
+  "eeg_median_abs_diff_uV_range": [
+   1.994,
+   52.694
+  ],
+  "copies_equal": 14,
+  "sfreqs": [
+   500.0
+  ]
+ },
+ "items": [
+  {
+   "sub": "Vpn01",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 114,
+   "duration_s": 4198.88,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 9266.784,
+     "p5_uV": -315419.076,
+     "p95_uV": 10334.921,
+     "median_abs_dev_uV": 35.645,
+     "median_abs_diff_uV": 6.307
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 6.42,
+     "ratio_60": 0.96
+    }
+   },
+   "sync": {
+    "n_a": 104,
+    "n_b": 113,
+    "tol_s": 0.1,
+    "matched": 104,
+    "offset_s": 375.4775,
+    "drift_ppm": 1.3,
+    "fit_offset_s": 375.4748,
+    "resid_ms_median": 0.46,
+    "resid_ms_max": 6.56,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-Vpn01_task-nback_channels.tsv",
+    "sub-Vpn01_task-nback_eeg.eeg",
+    "sub-Vpn01_task-nback_eeg.json",
+    "sub-Vpn01_task-nback_eeg.vhdr",
+    "sub-Vpn01_task-nback_eeg.vmrk",
+    "sub-Vpn01_task-nback_events.json",
+    "sub-Vpn01_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!01.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2099440,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn02",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 5,
+   "duration_s": 4440.6,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4919.738,
+     "p5_uV": -316268.848,
+     "p95_uV": 1713.582,
+     "median_abs_dev_uV": 26.937,
+     "median_abs_diff_uV": 1.994
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 57.6,
+     "ratio_60": 3.35
+    }
+   },
+   "sync": {
+    "n_a": 0,
+    "n_b": 112,
+    "tol_s": 0.1,
+    "matched": 0,
+    "verdict": "none"
+   },
+   "files": [
+    "sub-Vpn02_task-nback_channels.tsv",
+    "sub-Vpn02_task-nback_eeg.eeg",
+    "sub-Vpn02_task-nback_eeg.json",
+    "sub-Vpn02_task-nback_eeg.vhdr",
+    "sub-Vpn02_task-nback_eeg.vmrk",
+    "sub-Vpn02_task-nback_events.json",
+    "sub-Vpn02_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!02.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2220300,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn03",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 115,
+   "duration_s": 4508.5,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 8841.674,
+     "p5_uV": -316145.353,
+     "p95_uV": 1136.637,
+     "median_abs_dev_uV": 17.944,
+     "median_abs_diff_uV": 3.296
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 2.29,
+     "ratio_60": 0.91
+    }
+   },
+   "sync": {
+    "n_a": 104,
+    "n_b": 112,
+    "tol_s": 0.1,
+    "matched": 60,
+    "offset_s": -70.2127,
+    "drift_ppm": 2.2,
+    "fit_offset_s": -70.2204,
+    "resid_ms_median": 0.62,
+    "resid_ms_max": 3.4,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-Vpn03_task-nback_channels.tsv",
+    "sub-Vpn03_task-nback_eeg.eeg",
+    "sub-Vpn03_task-nback_eeg.json",
+    "sub-Vpn03_task-nback_eeg.vhdr",
+    "sub-Vpn03_task-nback_eeg.vmrk",
+    "sub-Vpn03_task-nback_events.json",
+    "sub-Vpn03_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!03.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2254250,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn04",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 114,
+   "duration_s": 4257.54,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 7354.369,
+     "p5_uV": -315606.616,
+     "p95_uV": 3119.344,
+     "median_abs_dev_uV": 21.729,
+     "median_abs_diff_uV": 4.598
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 101.92,
+     "ratio_60": 0.98
+    }
+   },
+   "sync": {
+    "n_a": 104,
+    "n_b": 113,
+    "tol_s": 0.1,
+    "matched": 104,
+    "offset_s": 117.6866,
+    "drift_ppm": 1.4,
+    "fit_offset_s": 117.6834,
+    "resid_ms_median": 0.83,
+    "resid_ms_max": 6.81,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-Vpn04_task-nback_channels.tsv",
+    "sub-Vpn04_task-nback_eeg.eeg",
+    "sub-Vpn04_task-nback_eeg.json",
+    "sub-Vpn04_task-nback_eeg.vhdr",
+    "sub-Vpn04_task-nback_eeg.vmrk",
+    "sub-Vpn04_task-nback_events.json",
+    "sub-Vpn04_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!04.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2128770,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn05",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 115,
+   "duration_s": 4288.18,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5929.931,
+     "p5_uV": -315857.512,
+     "p95_uV": -858.398,
+     "median_abs_dev_uV": 19.043,
+     "median_abs_diff_uV": 3.418
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 10.07,
+     "ratio_60": 1.09
+    }
+   },
+   "sync": {
+    "n_a": 104,
+    "n_b": 112,
+    "tol_s": 0.1,
+    "matched": 86,
+    "offset_s": 10.2283,
+    "drift_ppm": 1.5,
+    "fit_offset_s": 10.2255,
+    "resid_ms_median": 0.54,
+    "resid_ms_max": 2.45,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-Vpn05_task-nback_channels.tsv",
+    "sub-Vpn05_task-nback_eeg.eeg",
+    "sub-Vpn05_task-nback_eeg.json",
+    "sub-Vpn05_task-nback_eeg.vhdr",
+    "sub-Vpn05_task-nback_eeg.vmrk",
+    "sub-Vpn05_task-nback_events.json",
+    "sub-Vpn05_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!05.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2144090,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn06",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 113,
+   "duration_s": 4015.44,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 7042.215,
+     "p5_uV": -316703.255,
+     "p95_uV": 4823.323,
+     "median_abs_dev_uV": 22.135,
+     "median_abs_diff_uV": 2.686
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 10.87,
+     "ratio_60": 0.99
+    }
+   },
+   "sync": {
+    "n_a": 103,
+    "n_b": 112,
+    "tol_s": 0.1,
+    "matched": 103,
+    "offset_s": 10.9358,
+    "drift_ppm": 1.8,
+    "fit_offset_s": 10.9318,
+    "resid_ms_median": 1.08,
+    "resid_ms_max": 14.97,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-Vpn06_task-nback_channels.tsv",
+    "sub-Vpn06_task-nback_eeg.eeg",
+    "sub-Vpn06_task-nback_eeg.json",
+    "sub-Vpn06_task-nback_eeg.vhdr",
+    "sub-Vpn06_task-nback_eeg.vmrk",
+    "sub-Vpn06_task-nback_events.json",
+    "sub-Vpn06_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!06.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2007720,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn08",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 114,
+   "duration_s": 4598.96,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 12417.194,
+     "p5_uV": -316190.031,
+     "p95_uV": 324.178,
+     "median_abs_dev_uV": 27.629,
+     "median_abs_diff_uV": 2.93
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 12.41,
+     "ratio_60": 1.77
+    }
+   },
+   "sync": {
+    "n_a": 104,
+    "n_b": 112,
+    "tol_s": 0.1,
+    "matched": 104,
+    "offset_s": 92.309,
+    "drift_ppm": 1.3,
+    "fit_offset_s": 92.3056,
+    "resid_ms_median": 0.52,
+    "resid_ms_max": 6.71,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-Vpn08_task-nback_channels.tsv",
+    "sub-Vpn08_task-nback_eeg.eeg",
+    "sub-Vpn08_task-nback_eeg.json",
+    "sub-Vpn08_task-nback_eeg.vhdr",
+    "sub-Vpn08_task-nback_eeg.vmrk",
+    "sub-Vpn08_task-nback_events.json",
+    "sub-Vpn08_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!08.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2299480,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn11",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 112,
+   "duration_s": 4509.38,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 7890.868,
+     "p5_uV": -315727.061,
+     "p95_uV": 8577.432,
+     "median_abs_dev_uV": 24.943,
+     "median_abs_diff_uV": 5.168
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 6.22,
+     "ratio_60": 2.94
+    }
+   },
+   "sync": {
+    "n_a": 104,
+    "n_b": 112,
+    "tol_s": 0.1,
+    "matched": 104,
+    "offset_s": 26.424,
+    "drift_ppm": 1.4,
+    "fit_offset_s": 26.4211,
+    "resid_ms_median": 0.56,
+    "resid_ms_max": 4.54,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-Vpn11_task-nback_channels.tsv",
+    "sub-Vpn11_task-nback_eeg.eeg",
+    "sub-Vpn11_task-nback_eeg.json",
+    "sub-Vpn11_task-nback_eeg.vhdr",
+    "sub-Vpn11_task-nback_eeg.vmrk",
+    "sub-Vpn11_task-nback_events.json",
+    "sub-Vpn11_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!11.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2254690,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn14",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 112,
+   "duration_s": 3849.6,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4664.978,
+     "p5_uV": -315027.8,
+     "p95_uV": 12234.211,
+     "median_abs_dev_uV": 23.031,
+     "median_abs_diff_uV": 2.93
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 94.03,
+     "ratio_60": 1.09
+    }
+   },
+   "sync": {
+    "n_a": 104,
+    "n_b": 112,
+    "tol_s": 0.1,
+    "matched": 104,
+    "offset_s": 19.6069,
+    "drift_ppm": 1.3,
+    "fit_offset_s": 19.6045,
+    "resid_ms_median": 0.54,
+    "resid_ms_max": 6.79,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-Vpn14_task-nback_channels.tsv",
+    "sub-Vpn14_task-nback_eeg.eeg",
+    "sub-Vpn14_task-nback_eeg.json",
+    "sub-Vpn14_task-nback_eeg.vhdr",
+    "sub-Vpn14_task-nback_eeg.vmrk",
+    "sub-Vpn14_task-nback_events.json",
+    "sub-Vpn14_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!14.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 1924800,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn16",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 112,
+   "duration_s": 4497.16,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 10258.788,
+     "p5_uV": -316407.52,
+     "p95_uV": -2184.163,
+     "median_abs_dev_uV": 22.786,
+     "median_abs_diff_uV": 3.459
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 15.96,
+     "ratio_60": 0.98
+    }
+   },
+   "sync": {
+    "n_a": 104,
+    "n_b": 112,
+    "tol_s": 0.1,
+    "matched": 104,
+    "offset_s": -71.0077,
+    "drift_ppm": 1.4,
+    "fit_offset_s": -71.0108,
+    "resid_ms_median": 0.5,
+    "resid_ms_max": 3.57,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-Vpn16_task-nback_channels.tsv",
+    "sub-Vpn16_task-nback_eeg.eeg",
+    "sub-Vpn16_task-nback_eeg.json",
+    "sub-Vpn16_task-nback_eeg.vhdr",
+    "sub-Vpn16_task-nback_eeg.vmrk",
+    "sub-Vpn16_task-nback_events.json",
+    "sub-Vpn16_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!16.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2248580,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn17",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 112,
+   "duration_s": 4280.78,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 9272.521,
+     "p5_uV": -315444.466,
+     "p95_uV": 7504.233,
+     "median_abs_dev_uV": 25.838,
+     "median_abs_diff_uV": 2.97
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 57.2,
+     "ratio_60": 3.11
+    }
+   },
+   "sync": {
+    "n_a": 104,
+    "n_b": 112,
+    "tol_s": 0.1,
+    "matched": 104,
+    "offset_s": 39.5175,
+    "drift_ppm": 1.4,
+    "fit_offset_s": 39.5145,
+    "resid_ms_median": 0.55,
+    "resid_ms_max": 2.35,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-Vpn17_task-nback_channels.tsv",
+    "sub-Vpn17_task-nback_eeg.eeg",
+    "sub-Vpn17_task-nback_eeg.json",
+    "sub-Vpn17_task-nback_eeg.vhdr",
+    "sub-Vpn17_task-nback_eeg.vmrk",
+    "sub-Vpn17_task-nback_events.json",
+    "sub-Vpn17_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!17.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2140390,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn18",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 114,
+   "duration_s": 4380.5,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5251.057,
+     "p5_uV": -315455.982,
+     "p95_uV": 5237.019,
+     "median_abs_dev_uV": 23.56,
+     "median_abs_diff_uV": 4.191
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 19.68,
+     "ratio_60": 1.13
+    }
+   },
+   "sync": {
+    "n_a": 104,
+    "n_b": 114,
+    "tol_s": 0.1,
+    "matched": 104,
+    "offset_s": 57.2133,
+    "drift_ppm": 1.3,
+    "fit_offset_s": 57.2105,
+    "resid_ms_median": 0.6,
+    "resid_ms_max": 2.76,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-Vpn18_task-nback_channels.tsv",
+    "sub-Vpn18_task-nback_eeg.eeg",
+    "sub-Vpn18_task-nback_eeg.json",
+    "sub-Vpn18_task-nback_eeg.vhdr",
+    "sub-Vpn18_task-nback_eeg.vmrk",
+    "sub-Vpn18_task-nback_events.json",
+    "sub-Vpn18_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!18.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2190250,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn19",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 115,
+   "duration_s": 4316.48,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6572.224,
+     "p5_uV": -317127.126,
+     "p95_uV": 2618.408,
+     "median_abs_dev_uV": 72.225,
+     "median_abs_diff_uV": 52.694
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 3881.92,
+     "ratio_60": 1.02
+    }
+   },
+   "sync": {
+    "n_a": 103,
+    "n_b": 112,
+    "tol_s": 0.1,
+    "matched": 103,
+    "offset_s": 89.8719,
+    "drift_ppm": 3.5,
+    "fit_offset_s": 89.8654,
+    "resid_ms_median": 2.52,
+    "resid_ms_max": 36.58,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-Vpn19_task-nback_channels.tsv",
+    "sub-Vpn19_task-nback_eeg.eeg",
+    "sub-Vpn19_task-nback_eeg.json",
+    "sub-Vpn19_task-nback_eeg.vhdr",
+    "sub-Vpn19_task-nback_eeg.vmrk",
+    "sub-Vpn19_task-nback_events.json",
+    "sub-Vpn19_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!19.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2158240,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "Vpn20",
+   "ses": null,
+   "task": "nback",
+   "run": null,
+   "n_events": 115,
+   "duration_s": 4015.4,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5673.726,
+     "p5_uV": -315669.279,
+     "p95_uV": 7667.073,
+     "median_abs_dev_uV": 17.171,
+     "median_abs_diff_uV": 3.581
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.75,
+     "ratio_60": 0.98
+    }
+   },
+   "sync": {
+    "n_a": 104,
+    "n_b": 112,
+    "tol_s": 0.1,
+    "matched": 104,
+    "offset_s": 19.6685,
+    "drift_ppm": 2.1,
+    "fit_offset_s": 19.6648,
+    "resid_ms_median": 0.64,
+    "resid_ms_max": 14.66,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-Vpn20_task-nback_channels.tsv",
+    "sub-Vpn20_task-nback_eeg.eeg",
+    "sub-Vpn20_task-nback_eeg.json",
+    "sub-Vpn20_task-nback_eeg.vhdr",
+    "sub-Vpn20_task-nback_eeg.vmrk",
+    "sub-Vpn20_task-nback_events.json",
+    "sub-Vpn20_task-nback_events.tsv"
+   ],
+   "source": "EEG/EEG_raw_data.zip!20.vhdr",
+   "sampling_frequency": 500.0,
+   "n_samples": 2007700,
+   "channel_types": {
+    "eeg": 32,
+    "misc": 3
+   },
+   "copy_data_bytes_equal": true
+  }
+ ],
+ "lost_samples_markers": {
+  "Vpn01": 0,
+  "Vpn02": 3,
+  "Vpn03": 2,
+  "Vpn04": 0,
+  "Vpn05": 1,
+  "Vpn06": 0,
+  "Vpn08": 0,
+  "Vpn11": 0,
+  "Vpn14": 0,
+  "Vpn16": 0,
+  "Vpn17": 0,
+  "Vpn18": 0,
+  "Vpn19": 2,
+  "Vpn20": 2
+ }
+}

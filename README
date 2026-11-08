@@ -21,7 +21,7 @@ Neurophysiological (EEG, fNIRS), eye-tracking, performance, subjective and demog
 - Recordings converted: 14 of 14 selected (snirf files in the release); subjects: 14; total duration: 16.894 h.
 - fNIRS recording files found by the census, by format: {'snirf': 14}. Only the snirf files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'csv': 16, 'vmrk': 16, 'eeg': 16, 'vhdr': 16, 'sav': 2, 'sps': 2, 'mat': 1, 'm': 1}. They stay available from the source repository.
-- Raw EEG (BrainVision) for 16 participants, eye-tracking exports, demographic/performance/subjective tables and the authors' processed fNIRS MATLAB file stay in the source release.
+- Eye-tracking exports, demographic/performance/subjective tables and the authors' processed fNIRS MATLAB file stay in the source release. The raw EEG (BrainVision) of the 14 subjects of this copy is included (section 'EEG (added to this copy)').
 - Tasks (BIDS task labels): nback.
 - Device (census): NIRx.
 - Wavelengths (census, nm): 760; 850.
@@ -56,6 +56,17 @@ Neurophysiological (EEG, fNIRS), eye-tracking, performance, subjective and demog
 
 - The authors' file excluded_participants_and_blocks.txt asks to exclude block 1 of sub-Vpn01 and block 6 of sub-Vpn20 (a 2-back was performed instead of the first 3-back). Two further participants were excluded entirely by the authors and have no fNIRS file in the release..
 - The release fNIRS readme states that the stimuli in the SNIRF files do not match those in the authors' processed fnirs_data.mat, because the stimuli were edited by hand..
+
+## EEG (added to this copy)
+
+- 14 raw EEG recordings (BrainVision) of 14 subjects were added under sub-*/eeg/, one per subject, copied from the release file EEG/EEG_raw_data.zip (<nn>.vhdr/.vmrk/.eeg = sub-Vpn<nn>). Each belongs to the subject's single fNIRS run (task nback). Total duration 16.71 h; sampling rate 500.0 Hz.
+- The release holds EEG of 16 participants; the 2 participants whom the authors excluded entirely (no fNIRS file in the release, not in this copy) are not added. Their EEG stays in the source release.
+- The .eeg signal files are the release's bytes (checked for all 14 files). The header and marker files were rewritten only for the BIDS file names, the 'New Segment' timestamps (reduced to year-month-01, as in the fNIRS files of this copy) and date strings in the free-text comment section of the header.
+- Channels (types as read by MNE from the headers, counts over all recordings): {'eeg': 448, 'misc': 42}. The 3 MISC channels x_dir, y_dir, z_dir are the amplifier's built-in accelerometer (header unit mg).
+- Units: microvolts as stated in the BrainVision headers (MNE reads volts). The amplifier recorded without a hardware high-pass (low cutoff DC in channels.tsv), so electrode offsets dominate the raw values: median absolute EEG value per recording 4664.978-12417.194 microvolts, while the median absolute deviation from the channel median is 17.171-72.225 microvolts and the median sample-to-sample change 1.994-52.694 microvolts (first 60 s). High-pass filter the data before analysis.
+- Events: the BrainVision markers of each recording (events.tsv, one row per marker; trial_type = marker type/description as read by MNE). Markers 'New Segment/LostSamples: <n>' mark samples lost by the wireless amplifier (recordings with such markers: 5).
+- Sync with the fNIRS runs (EEG 'Stimulus' marker onsets against the fNIRS events.tsv onsets, one constant offset per run, 0.1 s tolerance): 11 shared, 2 partial, 1 none. Matched runs agree to about a millisecond with a clock drift of a few ppm. Recordings without Stimulus markers: sub-Vpn02. Runs matched only in part (lost samples shift the later markers, or the fNIRS stimuli were edited by hand as the release readme states): sub-Vpn03, sub-Vpn05. Per-run offsets, matched events and drift are in code/modalities/eeg_report.json.
+- PowerLineFrequency: 50 (from the EEG spectrum, power at 50 vs 60 Hz in the first recordings); EEGReference: not stated in the release (n/a).
 
 ## Source data, code and quality checks (version 1.0.2)
 
