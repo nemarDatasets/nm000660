@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and physiology of mental workload in pilots (Hamann et al. 2026)",
-  "description": "This dataset contains simultaneous fNIRS and EEG recordings from 14 male pilots performing an n-back task, collected to examine physiological indicators of mental workload in the cockpit. fNIRS data are stored as raw continuous-wave intensity in SNIRF format (760 and 850 nm, NIRx), and raw BrainVision EEG recordings (500 Hz) are included for the same subjects. It is a BIDS-NIRS conversion of a public multimethod release that also includes eye-tracking, performance and subjective measures.",
-  "methods_description": "fNIRS was recorded with a NIRx continuous-wave device at 760 and 850 nm during an n-back task. EEG was recorded with a wireless BrainVision amplifier at 500 Hz without a hardware high-pass filter, with a built-in accelerometer. EEG stimulus markers were synchronised to the fNIRS event onsets.",
+  "description": "This dataset contains fNIRS recordings and raw EEG from 14 male pilots performing an n-back mental workload task, converted to BIDS-NIRS (SNIRF) with added BrainVision EEG. It derives from a multimethod release that also includes eye-tracking, performance, subjective and demographic data. The data support research on physiological indicators of mental workload in the cockpit.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm during an n-back task. Wireless EEG was recorded at 500 Hz with a built-in accelerometer. SNIRF files were copied unchanged apart from anonymised metadata tags. EEG and fNIRS stimulus markers were synchronised per run.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -84,5 +84,5 @@
     ".vmrk",
     ".zip"
   ],
-  "source_hash": "2b61b529246e824022cde23ce85006e97e2aa8cf3345523a372c9645e48241b1"
+  "source_hash": "a82d1213a6d0740056cd33d8b94dad793b0f62af0fa51869a3f3cd318246d636"
 }
