@@ -1,0 +1,81 @@
+{
+ "base": "e04eb95244d37e2ea69bbd82c1750e7d16088222",
+ "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "inputs": {
+  "D": {
+   "base_commit": "e04eb95244d37e2ea69bbd82c1750e7d16088222",
+   "code_manifest_sha256": "28b6267c88a7b39c0d1e2c96de4f2638ed694a326530701e6ade89eac4a8452f",
+   "code_version": "geomd0_v14",
+   "files_sha256": {
+    "derivatives/fnirs-montage/README.md": "e4034698990ef68d7c578086308fd41279ce5704f9f514872b1b7e9871359784",
+    "derivatives/fnirs-montage/dataset_description.json": "1603171d9dad5f69cd019e2524d1b6df9675bfcea06c7a10b9392d30aa2a5ad2",
+    "derivatives/fnirs-montage/montage_recordings.tsv": "5e0446e5b9c7121087e7d7714015efe207a5c174580910347953eee8eb025086",
+    "derivatives/fnirs-montage/montages.tsv": "4ef705dee7660f892a71d2c0333fe6061d5b41c617b044dd886226bdd14a6efa",
+    "derivatives/fnirs-montage/montages/channels.json": "33efcf22dc143beb3e39cd2647eda9b18ed7bd642355bd5804f48c0ef6ce3dbc",
+    "derivatives/fnirs-montage/montages/mb6ffe49b83802bf1_channels.tsv": "a2d58cd1abab57a2d875ee5b9373c43757487b01f6020339ed632b2b30f25b28",
+    "derivatives/fnirs-montage/montages/mb6ffe49b83802bf1_optodes.tsv": "277ee6472747ad1240ea282e78e782861be6beaa31afd3368b5e200496b2154e",
+    "derivatives/fnirs-montage/sub-Vpn01/nirs/sub-Vpn01_space-fsaverage_coordsystem.json": "d2ad54b513e163955d5a2da03bfad5a27cf9a7470306cf8a648e662481fb7e7b",
+    "derivatives/fnirs-montage/sub-Vpn01/nirs/sub-Vpn01_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn02/nirs/sub-Vpn02_space-fsaverage_coordsystem.json": "fd0693f7de2960a62383ddf1c5513c297684d0809ac632bbe118a80f73683b0d",
+    "derivatives/fnirs-montage/sub-Vpn02/nirs/sub-Vpn02_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn03/nirs/sub-Vpn03_space-fsaverage_coordsystem.json": "ab9cfeec40a80eb6f12ea42311e68435c823962cbb1e9be6c6e24f782f5ee8be",
+    "derivatives/fnirs-montage/sub-Vpn03/nirs/sub-Vpn03_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn04/nirs/sub-Vpn04_space-fsaverage_coordsystem.json": "e885226bb1e67874fabc61f52fe1062b5620c81f735960b540e18a74e9148a46",
+    "derivatives/fnirs-montage/sub-Vpn04/nirs/sub-Vpn04_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn05/nirs/sub-Vpn05_space-fsaverage_coordsystem.json": "1f4c2a2c5de6354c843fb4d18f6028505c4039725880223ec939b18ba0860ccd",
+    "derivatives/fnirs-montage/sub-Vpn05/nirs/sub-Vpn05_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn06/nirs/sub-Vpn06_space-fsaverage_coordsystem.json": "dfcb3f17a3cff1bce388128bdae46da6630d916c192475ed9ea7dbbe2c1e9a3c",
+    "derivatives/fnirs-montage/sub-Vpn06/nirs/sub-Vpn06_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn08/nirs/sub-Vpn08_space-fsaverage_coordsystem.json": "01f8467425f5efea6fa77958782ec3a3771739dc7fc96f9eadec413a95c8e44b",
+    "derivatives/fnirs-montage/sub-Vpn08/nirs/sub-Vpn08_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn11/nirs/sub-Vpn11_space-fsaverage_coordsystem.json": "ebf6bac077087c65a2258d418f0c80e4360aff945af45cff18cca8d95a927e95",
+    "derivatives/fnirs-montage/sub-Vpn11/nirs/sub-Vpn11_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn14/nirs/sub-Vpn14_space-fsaverage_coordsystem.json": "0a41e4570c6f9701d8941d46f46428c443e0e67f1d893ef5e7a3a7816badf575",
+    "derivatives/fnirs-montage/sub-Vpn14/nirs/sub-Vpn14_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn16/nirs/sub-Vpn16_space-fsaverage_coordsystem.json": "16a7b13784915698ee7f6ff8867e7fe0dee4e7d0642ef80d55280efad5bfb3fa",
+    "derivatives/fnirs-montage/sub-Vpn16/nirs/sub-Vpn16_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn17/nirs/sub-Vpn17_space-fsaverage_coordsystem.json": "46f94d8d161547d419cc660022a71b4b1ce8299957e05a413bab3f6c8ae23fe1",
+    "derivatives/fnirs-montage/sub-Vpn17/nirs/sub-Vpn17_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn18/nirs/sub-Vpn18_space-fsaverage_coordsystem.json": "807e461c0487251086fbe59e188a56ff083c8271986451be78b054543f6efddf",
+    "derivatives/fnirs-montage/sub-Vpn18/nirs/sub-Vpn18_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn19/nirs/sub-Vpn19_space-fsaverage_coordsystem.json": "fdfff65f769afc4481e56aef177af558b31c81927a38a9d07dce86c3e02190ba",
+    "derivatives/fnirs-montage/sub-Vpn19/nirs/sub-Vpn19_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3",
+    "derivatives/fnirs-montage/sub-Vpn20/nirs/sub-Vpn20_space-fsaverage_coordsystem.json": "9ab58c1bd75c921b41533bd7d3f5ef93d91879e05aab2b2a0642ef6f5a10d497",
+    "derivatives/fnirs-montage/sub-Vpn20/nirs/sub-Vpn20_space-fsaverage_optodes.tsv": "b461a487ace64d06de94033ab13073b450462d3fc21b297ade6d86439c3befd3"
+   },
+   "manifest_sha256": "4530cee3313a62bc4f888c96f2095f556e190662ebeeb1cae5a0334a92686357",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000660",
+   "qa": {
+    "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
+    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
+    "state": "pass"
+   },
+   "ready_sha256": "d68a1c3784a3c69d5d549a3587f03860e0aea0601d76a91fe25e43f6d7edff36"
+  }
+ },
+ "payloads_added": [
+  "D"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "D": {
+   "base_commit": "e04eb95244d37e2ea69bbd82c1750e7d16088222",
+   "bytes": 47593,
+   "code_version": "geomd0_v14",
+   "n_files": 35,
+   "qa": {
+    "detail": "PASS entry tiers ['T2'] (entry code geomd0_v14, utc 2026-11-11T20:15:45Z, status final under the revised rule: every READY tree of this code )",
+    "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+    "pass_json_sha256": "614274f0d291b37a2854d11c457bc78c4e0440252426c962a26fb22f7ab35873",
+    "state": "pass"
+   },
+   "status": "added",
+   "tiers_written": [
+    "T2"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}
