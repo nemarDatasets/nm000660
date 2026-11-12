@@ -14,6 +14,25 @@
         "Description": "The event code (also known as trigger code or event ID) associated with the event."
     },
     "trial_type": {
-        "Description": "The type, category, or name of the event."
+        "Description": "The type, category, or name of the event.",
+        "Levels": {
+            "1": "meaning not stated in the source",
+            "2": "meaning not stated in the source",
+            "8": "meaning not stated in the source",
+            "128": "meaning not stated in the source",
+            "Comment/EndPrealloc": "meaning not stated in the source",
+            "Comment/StartPrealloc": "meaning not stated in the source",
+            "New Segment/LostSamples: 1": "meaning not stated in the source",
+            "New Segment/LostSamples: 2": "meaning not stated in the source",
+            "New Segment/LostSamples: 2353": "meaning not stated in the source",
+            "New Segment/LostSamples: 259": "meaning not stated in the source",
+            "New Segment/LostSamples: 3": "meaning not stated in the source",
+            "New Segment/LostSamples: 4": "meaning not stated in the source",
+            "New Segment/LostSamples: 63": "meaning not stated in the source",
+            "Response/R  8": "meaning not stated in the source",
+            "Stimulus/S  1": "meaning not stated in the source",
+            "Stimulus/S  2": "meaning not stated in the source",
+            "Stimulus/S  8": "meaning not stated in the source"
+        }
     }
 }

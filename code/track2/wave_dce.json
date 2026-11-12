@@ -1,6 +1,162 @@
 {
  "base": "e04eb95244d37e2ea69bbd82c1750e7d16088222",
  "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "followups": [
+  {
+   "base": "8e0a5fd0907c4b1be587824eb291a7fe5db1a2b5",
+   "code_version": "dbb9be6aa28cdee0652d05c4766d52027fec9731 manifest_sha256=4c296401339923f537ff119dcdd311b0abc12c0e28631a5e483c8828e236731e",
+   "inputs": {
+    "C": {
+     "base": "8e0a5fd0907c4b1be587824eb291a7fe5db1a2b5",
+     "json_sha256": "3100d5246a98a9fd9919a4d325f3476b6f3ac5dbf06ea561501e474a2d513583",
+     "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000660.json",
+     "ready_sha256": "0ae6891456bfb182f74b21a324cef6cb03c15a52f6a1d8e4959598ce39cd8ded"
+    }
+   },
+   "payloads_added": [
+    "C"
+   ],
+   "payloads_refused": {
+    "D": "already added by an earlier wave DCE commit (code/track2/wave_dce.json lists it): never added again"
+   },
+   "payloads_skipped": {},
+   "record_sha256_before": "ce99a192dfb2e0c183bce8eaafc85896d8af7f02c4c6da35df233fc9e0d052d6",
+   "results": {
+    "C": {
+     "codes_added": 255,
+     "column": "trial_type",
+     "evidence": [
+      {
+       "code": "*",
+       "finding": "event_codes status not_stated; mapped 0; papers: 10.3389/fphys.2026.1893570 (deposit_txt); 10.17605/osf.io/yxrke (deposit_txt)",
+       "quote": "",
+       "source": "audit317/paper_montage_1111/evidence/nm000660.json (paper round, miner E1)"
+      }
+     ],
+     "existing_differs": 0,
+     "files_changed": [
+      "sub-Vpn01/eeg/sub-Vpn01_task-nback_events.json",
+      "sub-Vpn02/eeg/sub-Vpn02_task-nback_events.json",
+      "sub-Vpn03/eeg/sub-Vpn03_task-nback_events.json",
+      "sub-Vpn04/eeg/sub-Vpn04_task-nback_events.json",
+      "sub-Vpn05/eeg/sub-Vpn05_task-nback_events.json",
+      "sub-Vpn06/eeg/sub-Vpn06_task-nback_events.json",
+      "sub-Vpn08/eeg/sub-Vpn08_task-nback_events.json",
+      "sub-Vpn11/eeg/sub-Vpn11_task-nback_events.json",
+      "sub-Vpn14/eeg/sub-Vpn14_task-nback_events.json",
+      "sub-Vpn16/eeg/sub-Vpn16_task-nback_events.json",
+      "sub-Vpn17/eeg/sub-Vpn17_task-nback_events.json",
+      "sub-Vpn18/eeg/sub-Vpn18_task-nback_events.json",
+      "sub-Vpn19/eeg/sub-Vpn19_task-nback_events.json",
+      "sub-Vpn20/eeg/sub-Vpn20_task-nback_events.json",
+      "task-nback_events.json"
+     ],
+     "n_levels": 17,
+     "payload_base": "8e0a5fd0907c4b1be587824eb291a7fe5db1a2b5",
+     "per_file": [
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn01/eeg/sub-Vpn01_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn02/eeg/sub-Vpn02_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn03/eeg/sub-Vpn03_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn04/eeg/sub-Vpn04_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn05/eeg/sub-Vpn05_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn06/eeg/sub-Vpn06_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn08/eeg/sub-Vpn08_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn11/eeg/sub-Vpn11_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn14/eeg/sub-Vpn14_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn16/eeg/sub-Vpn16_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn17/eeg/sub-Vpn17_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn18/eeg/sub-Vpn18_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn19/eeg/sub-Vpn19_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "sub-Vpn20/eeg/sub-Vpn20_task-nback_events.json",
+       "how": "Levels added"
+      },
+      {
+       "codes_added": 17,
+       "file": "task-nback_events.json",
+       "how": "Levels added"
+      }
+     ],
+     "status": "added",
+     "unmapped": [
+      "1",
+      "2",
+      "8",
+      "128",
+      "Comment/EndPrealloc",
+      "Comment/StartPrealloc",
+      "New Segment/LostSamples: 1",
+      "New Segment/LostSamples: 2",
+      "New Segment/LostSamples: 2353",
+      "New Segment/LostSamples: 259",
+      "New Segment/LostSamples: 3",
+      "New Segment/LostSamples: 4",
+      "New Segment/LostSamples: 63",
+      "Response/R  8",
+      "Stimulus/S  1",
+      "Stimulus/S  2",
+      "Stimulus/S  8"
+     ]
+    }
+   },
+   "rule": "additions only, the rules of the first wave DCE commit; only payload kinds that this record does not list as added (payloads_added of the first commit and of every earlier follow-up entry); a kind already added is refused, never added again or overwritten",
+   "wave": "DCE2",
+   "written_by": "fnirs_bids.track2_dce build-dce --followup (private NEMAR enrichment, Track 2 wave DCE follow-up)"
+  }
+ ],
  "inputs": {
   "D": {
    "base_commit": "e04eb95244d37e2ea69bbd82c1750e7d16088222",
