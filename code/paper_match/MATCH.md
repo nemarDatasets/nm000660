@@ -2,7 +2,7 @@
 
 - Paper: Anneke Hamann (first author) (2026). Examining physiological parameters of mental workload in the cockpit: a multimethod approach. Frontiers in Physiology. https://doi.org/10.3389/fphys.2026.1893570
 - Association: confirmed (data statement: paper: data collected by DLR publicly available via doi 10.17605/OSF.IO/YXRKE; the OSF record holds the data 'for the publication' with this pap [...]; N: 16 pilots recruited, 2 excluded (sleepiness), final sample 14 / deposit Current exact main: 14 subjects; nirs14, eeg14; task: flight-simulator task with an adapted n-back (0- to 3-back) and a monitoring task, 5-min blocks / deposit Current tasks {"nback": 14}; device: NIRx NIRSport2, 8 sources, 7 detectors, 8 short-distance channels, 10 Hz / deposit Current NIRS metadata: {"Manufacturer": {"NIRx Medizintechnik GmbH": [...]; authors: Hamann A. et al. (Frontiers in Physiology 2026) / deposit Authors: Rankova, Carstengerdes, Hamann (OSF creators)).
-- Match made by the facts lane against commit 7846e4c80568b2ddce6f474580f045c345c0ad8c; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 7846e4c80568 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
