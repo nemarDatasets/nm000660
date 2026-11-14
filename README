@@ -32,8 +32,8 @@ Neurophysiological (EEG, fNIRS), eye-tracking, performance, subjective and demog
 
 ## Participants
 
-- participants.tsv lists the 14 converted subjects. Columns age come from the source participants.tsv or the recording file headers (14 subjects).
-- age is taken from the release table Demographics_Performance_Subjective.csv (column Alter). The paper reports that all participants were male; sex and handedness are coded numerically in the release table without a codebook and are not copied.
+- participants.tsv lists the 14 converted subjects. Columns age, sex and handedness come from the release table Demographics_Performance_Subjective.csv (14 subjects; see below).
+- age is taken from the release table Demographics_Performance_Subjective.csv (column Alter). The paper reports that all participants were male. sex and handedness come from the same release table (columns Geschlecht and Hand), recoded to BIDS codes (F/M/O, L/R/A) with the SPSS value labels of Demographics_Performance_Subjective.sav in the same zip.
 - Census value, population: Healthy (source: paper (gold)).
 
 ## Conversion

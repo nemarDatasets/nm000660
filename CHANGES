@@ -1,3 +1,7 @@
+1.0.9
+  - README: participants note updated: sex and handedness are now columns, in BIDS codes from the release SPSS value labels
+  - Funding added: funders and grant numbers as printed in the associated paper (doi:10.3389/fphys.2026.1893570)
+
 1.0.8
   - Name changed to "fNIRS, EEG, eye tracking and motion of n-back workload during simulated flight in pilots (Hamann et al. 2026)" (was "fNIRS and physiology of mental workload in pilots (Hamann et al. 2026)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve

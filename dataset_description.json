@@ -36,5 +36,8 @@
   "DatasetVersion": "1.0.3",
   "EthicsApprovals": [
     "The study was approved by the medical ethics commission of the North Rhine State Chamber of Physicians, Germany (No. 2023190)"
+  ],
+  "Funding": [
+    "German Federal Ministry of Defense (basic funding)"
   ]
 }
