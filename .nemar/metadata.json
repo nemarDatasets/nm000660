@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS and physiology of mental workload in pilots (Hamann et al. 2026)",
-  "description": "This dataset contains fNIRS recordings and raw EEG from 14 male pilots performing an n-back mental workload task, converted to BIDS-NIRS (SNIRF) with added BrainVision EEG. It derives from a multimethod release that also includes eye-tracking, performance, subjective and demographic data. The data support research on physiological indicators of mental workload in the cockpit.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm during an n-back task. Wireless EEG was recorded at 500 Hz with a built-in accelerometer. SNIRF files were copied unchanged apart from anonymised metadata tags. EEG and fNIRS stimulus markers were synchronised per run.",
+  "title": "fNIRS, EEG, eye tracking and motion of n-back workload during simulated flight in pilots (Hamann et al. 2026)",
+  "description": "This dataset contains simultaneously recorded fNIRS (NIRx, 760/850 nm, raw continuous-wave intensity in SNIRF), raw EEG (BrainVision, 500 Hz), eye-tracking and motion data from 14 pilots performing an n-back working memory task to manipulate mental workload during simulated flight. It was collected to examine physiological parameters of mental workload in the cockpit using a multimethod approach. The data are organised in BIDS 1.10 as a converted copy of the public OSF release.",
+  "methods_description": "Pilots performed n-back task blocks while fNIRS was recorded with a NIRx system at 760 and 850 nm, and EEG was recorded with a wireless amplifier at 500 Hz without a hardware high-pass filter. The amplifier's built-in accelerometer provided motion channels. EEG and fNIRS runs were synchronised via stimulus markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,21 +21,19 @@
       "term": "EEG"
     },
     {
+      "term": "eye tracking"
+    },
+    {
       "term": "mental workload"
+    },
+    {
+      "term": "n-back"
     },
     {
       "term": "pilots"
     },
     {
-      "term": "n-back task"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Aviation"
+      "term": "flight simulation"
     }
   ],
   "related_identifiers": [
@@ -84,5 +82,5 @@
     ".vmrk",
     ".zip"
   ],
-  "source_hash": "a82d1213a6d0740056cd33d8b94dad793b0f62af0fa51869a3f3cd318246d636"
+  "source_hash": "a04defd48728ba7d32f73b3b8917c6792b0e71a53b226941a6ced2b80c6c4f90"
 }
