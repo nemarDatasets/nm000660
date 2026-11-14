@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, eye tracking and motion of n-back workload during simulated flight in pilots (Hamann et al. 2026)",
-  "description": "This dataset contains simultaneously recorded fNIRS (NIRx, 760/850 nm, raw continuous-wave intensity in SNIRF), raw EEG (BrainVision, 500 Hz), eye-tracking and motion data from 14 pilots performing an n-back working memory task to manipulate mental workload during simulated flight. It was collected to examine physiological parameters of mental workload in the cockpit using a multimethod approach. The data are organised in BIDS 1.10 as a converted copy of the public OSF release.",
-  "methods_description": "Pilots performed n-back task blocks while fNIRS was recorded with a NIRx system at 760 and 850 nm, and EEG was recorded with a wireless amplifier at 500 Hz without a hardware high-pass filter. The amplifier's built-in accelerometer provided motion channels. EEG and fNIRS runs were synchronised via stimulus markers.",
+  "description": "Multimodal recordings of mental workload in pilots performing an n-back task during simulated flight. The dataset includes continuous-wave fNIRS (NIRx, 760/850 nm) and raw BrainVision EEG with an accelerometer, plus events for 14 participants. Eye-tracking, performance and subjective data stay in the source release. It supports research on physiological markers of mental workload in the cockpit.",
+  "methods_description": "Fourteen pilots each completed a single n-back workload session during simulated flight. fNIRS was recorded with a NIRx device at 760 and 850 nm and stored as SNIRF. EEG was recorded at 500 Hz with a wireless amplifier without hardware high-pass filtering and stored as BrainVision files. Marker events allowed EEG and fNIRS runs to be synchronized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,19 +21,19 @@
       "term": "EEG"
     },
     {
-      "term": "eye tracking"
-    },
-    {
       "term": "mental workload"
     },
     {
-      "term": "n-back"
+      "term": "n-back task"
     },
     {
       "term": "pilots"
     },
     {
       "term": "flight simulation"
+    },
+    {
+      "term": "eye tracking"
     }
   ],
   "related_identifiers": [
@@ -82,5 +82,14 @@
     ".vmrk",
     ".zip"
   ],
-  "source_hash": "a04defd48728ba7d32f73b3b8917c6792b0e71a53b226941a6ced2b80c6c4f90"
+  "funding_references": [
+    {
+      "funder_name": "German Federal Ministry of Defense (basic funding)"
+    },
+    {
+      "funder_name": "German Federal Ministry of Defense",
+      "award_title": "basic funding"
+    }
+  ],
+  "source_hash": "a80a4ae4301fe66cb274f61265e630ad456c0813c952f4bb2872c11009c20bb3"
 }
