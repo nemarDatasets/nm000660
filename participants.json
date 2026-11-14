@@ -5,5 +5,21 @@
   "age": {
     "Description": "Age as given in the source (participants.tsv, or the recording file header)",
     "Units": "year"
+  },
+  "sex": {
+    "Description": "Sex of the participant, from the release file sourcedata/osf_yxrke/Demographics_performance_subjective/Demographics_Performance_Subjective.zip (member Demographics_Performance_Subjective.csv, column 'Geschlecht'), recoded with the SPSS value labels in the same zip (Demographics_Performance_Subjective.sav: 0 = 'Weiblich', 1 = 'M\u00e4nnlich', 2 = 'Divers / Weitere')",
+    "Levels": {
+      "F": "female (source code 0, 'Weiblich')",
+      "M": "male (source code 1, 'M\u00e4nnlich')",
+      "O": "other (source code 2, 'Divers / Weitere')"
+    }
+  },
+  "handedness": {
+    "Description": "Handedness of the participant, from the release file sourcedata/osf_yxrke/Demographics_performance_subjective/Demographics_Performance_Subjective.zip (member Demographics_Performance_Subjective.csv, column 'Hand'), recoded with the SPSS value labels in the same zip (Demographics_Performance_Subjective.sav: 0 = 'Linksh\u00e4ndig', 1 = 'Rechtsh\u00e4ndig', 2 = 'Beidh\u00e4ndig')",
+    "Levels": {
+      "L": "left (source code 0, 'Linksh\u00e4ndig')",
+      "R": "right (source code 1, 'Rechtsh\u00e4ndig')",
+      "A": "both hands (source code 2, 'Beidh\u00e4ndig')"
+    }
   }
 }

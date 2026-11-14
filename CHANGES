@@ -1,3 +1,9 @@
+1.0.8
+  - Name changed to "fNIRS, EEG, eye tracking and motion of n-back workload during simulated flight in pilots (Hamann et al. 2026)" (was "fNIRS and physiology of mental workload in pilots (Hamann et al. 2026)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+  - participants.tsv: sex and handedness columns added from the release demographics file, in BIDS codes per the release's SPSS value labels
+
 1.0.7
   - Paper-match notes: internal tool names and local paths removed; no fact, value or verdict changed.
 
