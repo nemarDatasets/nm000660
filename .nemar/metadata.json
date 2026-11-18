@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, eye tracking and motion of n-back workload during simulated flight in pilots (Hamann et al. 2026)",
-  "description": "Multimodal recordings of mental workload in pilots performing an n-back task during simulated flight. The dataset combines fNIRS (NIRx, SNIRF), raw EEG (BrainVision) with accelerometer channels, and event markers from 14 participants. Eye-tracking, performance, subjective and demographic data remain in the source release. It supports research on physiological indicators of mental workload in the cockpit.",
-  "methods_description": "Participants performed an n-back workload task during simulated flight. Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm. EEG was recorded with a wireless amplifier at 500 Hz without a hardware high-pass filter, and included a built-in 3-axis accelerometer. EEG and fNIRS stimulus markers were synchronised per run.",
+  "description": "Multimodal neurophysiological dataset from 14 pilots performing an n-back mental workload task during simulated flight. It contains continuous-wave fNIRS (NIRx, 760/850 nm) in SNIRF format, raw 500 Hz BrainVision EEG with accelerometer channels, and event markers. The data support research on physiological indicators of mental workload in the cockpit. Eye-tracking, performance, and subjective data remain in the source release.",
+  "methods_description": "Participants performed n-back tasks of varying difficulty during simulated flight while fNIRS (NIRx, wavelengths 760 and 850 nm, raw CW intensity), wireless EEG (BrainVision, 500 Hz, with built-in accelerometer), and eye tracking were recorded. fNIRS data were converted to BIDS-NIRS (SNIRF) without filtering or resampling, and the raw EEG was added in BIDS format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,13 +27,13 @@
       "term": "n-back"
     },
     {
+      "term": "eye tracking"
+    },
+    {
       "term": "pilots"
     },
     {
       "term": "flight simulation"
-    },
-    {
-      "term": "eye tracking"
     }
   ],
   "related_identifiers": [
@@ -91,5 +91,5 @@
     ".vmrk",
     ".zip"
   ],
-  "source_hash": "887e8d1abbc370c3a5f1d2c33c7ed8b001d68b1b842c5999d0151481a452a6fb"
+  "source_hash": "9f02df61b45bfcb49a9670280bb0fc5a822a27459718e7eee23c3540dc4dbf83"
 }
