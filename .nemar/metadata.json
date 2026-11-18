@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, EEG, eye tracking and motion of n-back workload during simulated flight in pilots (Hamann et al. 2026)",
-  "description": "Multimodal recordings of mental workload in pilots performing an n-back task during simulated flight. The dataset includes continuous-wave fNIRS (NIRx, 760/850 nm) and raw BrainVision EEG with an accelerometer, plus events for 14 participants. Eye-tracking, performance and subjective data stay in the source release. It supports research on physiological markers of mental workload in the cockpit.",
-  "methods_description": "Fourteen pilots each completed a single n-back workload session during simulated flight. fNIRS was recorded with a NIRx device at 760 and 850 nm and stored as SNIRF. EEG was recorded at 500 Hz with a wireless amplifier without hardware high-pass filtering and stored as BrainVision files. Marker events allowed EEG and fNIRS runs to be synchronized.",
+  "description": "Multimodal recordings of mental workload in pilots performing an n-back task during simulated flight. The dataset combines fNIRS (NIRx, SNIRF), raw EEG (BrainVision) with accelerometer channels, and event markers from 14 participants. Eye-tracking, performance, subjective and demographic data remain in the source release. It supports research on physiological indicators of mental workload in the cockpit.",
+  "methods_description": "Participants performed an n-back workload task during simulated flight. Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm. EEG was recorded with a wireless amplifier at 500 Hz without a hardware high-pass filter, and included a built-in 3-axis accelerometer. EEG and fNIRS stimulus markers were synchronised per run.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,7 +24,7 @@
       "term": "mental workload"
     },
     {
-      "term": "n-back task"
+      "term": "n-back"
     },
     {
       "term": "pilots"
@@ -58,6 +58,15 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "funding_references": [
+    {
+      "funder_name": "German Federal Ministry of Defense (basic funding)"
+    },
+    {
+      "funder_name": "German Federal Ministry of Defense",
+      "award_title": "basic funding"
+    }
+  ],
   "resource_type_general": "Dataset",
   "resource_type_specific": "EEG Dataset",
   "modalities": [
@@ -82,14 +91,5 @@
     ".vmrk",
     ".zip"
   ],
-  "funding_references": [
-    {
-      "funder_name": "German Federal Ministry of Defense (basic funding)"
-    },
-    {
-      "funder_name": "German Federal Ministry of Defense",
-      "award_title": "basic funding"
-    }
-  ],
-  "source_hash": "a80a4ae4301fe66cb274f61265e630ad456c0813c952f4bb2872c11009c20bb3"
+  "source_hash": "887e8d1abbc370c3a5f1d2c33c7ed8b001d68b1b842c5999d0151481a452a6fb"
 }
