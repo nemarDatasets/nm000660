@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS, EEG, eye tracking and motion of n-back workload during simulated flight in pilots (Hamann et al. 2026)",
+  "Name": "Multimethod data on mental workload in pilots (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
