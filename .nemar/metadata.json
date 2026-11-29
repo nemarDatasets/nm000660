@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimethod data on mental workload in pilots",
-  "description": "This dataset contains simultaneous fNIRS and EEG recordings, along with eye-tracking, motion, performance and subjective measures, from 14 male pilots performing an n-back task of varying workload during simulated flight. It is a BIDS-NIRS conversion (SNIRF) of a public OSF release, with raw BrainVision EEG added for the same subjects. The data support research on physiological indicators of mental workload in the cockpit.",
-  "methods_description": "fNIRS was recorded with a NIRx continuous-wave system (760 and 850 nm) and stored as SNIRF. EEG was recorded with a wireless amplifier with a built-in accelerometer at 500 Hz, without a hardware high-pass filter. Participants performed an n-back task during simulated flight, and stimulus events were recorded in both the fNIRS and EEG files.",
+  "description": "This dataset contains simultaneous fNIRS and EEG recordings, with accompanying eye-tracking, performance, subjective and demographic data, from 14 male pilots performing an n-back working memory task during simulated flight at different workload levels. It supports research on physiological markers of mental workload in the cockpit. The fNIRS data are provided in SNIRF format and the raw EEG in BrainVision format, organized according to BIDS.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at 760 and 850 nm. Raw EEG was recorded at 500 Hz with a wireless amplifier that has a built-in accelerometer. Participants performed n-back tasks of varying difficulty during simulated flight. Event markers allow EEG and fNIRS runs to be synchronized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,7 +24,7 @@
       "term": "mental workload"
     },
     {
-      "term": "n-back task"
+      "term": "n-back"
     },
     {
       "term": "pilots"
@@ -74,7 +74,7 @@
     "nirs"
   ],
   "sizes": [
-    "7.07 GB (39 files)"
+    "9.98 GB (68 files)"
   ],
   "formats": [
     ".eeg",
