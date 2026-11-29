@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Multimethod data on mental workload in pilots (fNIRS)",
-  "description": "This dataset contains simultaneous fNIRS and EEG recordings from 14 pilots performing an n-back working memory task during simulated flight at varying workload levels. It is a BIDS-NIRS (SNIRF) conversion of a public OSF release, with raw BrainVision EEG added for the same participants. Eye-tracking, performance, subjective and demographic data accompany the original release. The data support research on physiological markers of mental workload in the cockpit.",
-  "methods_description": "fNIRS was recorded with a NIRx continuous-wave device at 760 and 850 nm and stored as raw CW intensity in SNIRF. EEG was recorded with a wireless amplifier at 500 Hz without a hardware high-pass, and includes 3 accelerometer channels. Participants performed an n-back task during simulated flight. Events were taken from stimulus markers in the SNIRF files and BrainVision marker files.",
+  "title": "Multimethod data on mental workload in pilots",
+  "description": "This dataset contains simultaneous fNIRS and EEG recordings, along with eye-tracking, motion, performance and subjective measures, from 14 male pilots performing an n-back task of varying workload during simulated flight. It is a BIDS-NIRS conversion (SNIRF) of a public OSF release, with raw BrainVision EEG added for the same subjects. The data support research on physiological indicators of mental workload in the cockpit.",
+  "methods_description": "fNIRS was recorded with a NIRx continuous-wave system (760 and 850 nm) and stored as SNIRF. EEG was recorded with a wireless amplifier with a built-in accelerometer at 500 Hz, without a hardware high-pass filter. Participants performed an n-back task during simulated flight, and stimulus events were recorded in both the fNIRS and EEG files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,13 +30,10 @@
       "term": "pilots"
     },
     {
-      "term": "flight simulation"
+      "term": "eye tracking"
     },
     {
-      "term": "Eye-Tracking Technology",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000084542"
+      "term": "flight simulation"
     }
   ],
   "related_identifiers": [
@@ -83,8 +80,6 @@
     ".eeg",
     ".json",
     ".md",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -95,5 +90,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "5d325173bea83b169077080769bdf121e6b04bf5df38c22e4b4d2bbe00618b57"
+  "source_hash": "38516129239f433c6c15bece3d5d7746aba7b3ca9d19d8f56a0af090b583bd3f"
 }
