@@ -1,5 +1,5 @@
 {
-  "Name": "Multimethod data on mental workload in pilots (fNIRS)",
+  "Name": "Multimethod data on mental workload in pilots",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -40,5 +40,5 @@
   "Funding": [
     "German Federal Ministry of Defense (basic funding)"
   ],
-  "Version": "1.0.14"
+  "Version": "1.0.15"
 }

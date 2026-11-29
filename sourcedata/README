@@ -21,3 +21,7 @@ Every original file was screened (archives and office files member by member, HD
 
 - 10.3389_fphys.2026.1893570.pdf: Examining physiological parameters of mental workload in the cockpit: a multimethod approach (https://doi.org/10.3389/fphys.2026.1893570), publishedVersion, licence CC-BY; licence statement and source in paper/LICENSE.txt.
 
+
+## Changes in version 1.0.15 (2026-11-29)
+
+Files under sourcedata/ were edited for the identifier screen; see CHANGES 1.0.15 for the list. The upstream record (SourceDatasets) still holds the original files.
