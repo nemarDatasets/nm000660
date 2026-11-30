@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimethod data on mental workload in pilots",
-  "description": "This dataset contains multimodal recordings of mental workload in pilots performing an n-back task during simulated flight. It includes fNIRS (NIRx, SNIRF), raw EEG (BrainVision), and event markers from 14 male participants. The original release also holds eye-tracking, performance, subjective and demographic data. The data support analysis of physiological indicators of mental workload in the cockpit.",
-  "methods_description": "Participants performed an n-back workload task during simulated flight. fNIRS was recorded with a NIRx continuous-wave device at 760 and 850 nm. EEG was recorded with a wireless amplifier at 500 Hz without a hardware high-pass, with a built-in accelerometer. fNIRS and EEG event markers were synchronized per run. The data were converted to BIDS-NIRS and BIDS EEG.",
+  "description": "This dataset contains simultaneous neurophysiological recordings (fNIRS and EEG) from pilots performing an n-back working memory task at several load levels during simulated flight. It was collected to examine physiological indicators of mental workload in the cockpit. This NEMAR copy converts the public OSF release to BIDS (SNIRF for fNIRS, BrainVision for EEG) for 14 male participants.",
+  "methods_description": "fNIRS was recorded with a NIRx system at 760 and 850 nm (continuous-wave intensity, SNIRF). Raw EEG was recorded wirelessly at 500 Hz with a built-in accelerometer, without a hardware high-pass filter. Participants performed an n-back task during simulated flight, and events were derived from stimulus markers. The original release also includes eye tracking, performance, and subjective data.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,10 +24,10 @@
       "term": "mental workload"
     },
     {
-      "term": "pilots"
+      "term": "n-back task"
     },
     {
-      "term": "n-back task"
+      "term": "pilots"
     },
     {
       "term": "eye tracking"
@@ -90,5 +90,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "206b9de5cd610d85f15468c95c5eeabed31ce34dc9c8c7a3d6dc6878528d4214"
+  "source_hash": "f7344048dd59ae211b19b3040dcc4f0c597ba9457bed2b1bdbd4741a621e0b77"
 }
