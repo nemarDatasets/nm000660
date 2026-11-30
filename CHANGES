@@ -1,3 +1,7 @@
+1.0.16 2026-11-29
+  - README title set to the dataset Name "Multimethod data on mental workload in pilots" (it was "fNIRS, EEG, eye tracking and motion of n-back workload during simulated flight in pilots (Hamann et al. 2026)").
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-11-29
   - Name set to the upstream title "Multimethod data on mental workload in pilots" (it was "Multimethod data on mental workload in pilots (fNIRS)").
   - SNIRF metadata scrubbed in 14 BIDS recording(s): MeasurementDate set to 1 January of the recording year (28 tag(s) over tree and archives). Signal data unchanged.
