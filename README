@@ -40,8 +40,8 @@ Neurophysiological (EEG, fNIRS), eye-tracking, performance, subjective and demog
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 at conversion and later set to 1 January of the recording year (see CHANGES; set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 14 of 14 converted files open with mne.io.read_raw_snirf (MNE-Python).
 
@@ -73,18 +73,18 @@ Neurophysiological (EEG, fNIRS), eye-tracking, performance, subjective and demog
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/osf_yxrke/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/osf_yxrke/: the original release files as downloaded, except for the de-identification edits listed in CHANGES (recording dates in the files and archives listed there set to 1 January of the recording year) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-- sourcedata/paper/10.3389_fphys.2026.1893570.pdf: open-access PDF of the paper (CC-BY).
+- sourcedata/paper/10.3389_fphys.2026.1893570.txt: plain text of the open-access paper (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included in this copy; the paper is cited by DOI.
 
 ## Paper and verification
 
 - Paper: Anneke Hamann (first author) (2026). Examining physiological parameters of mental workload in the cockpit: a multimethod approach. Frontiers in Physiology. https://doi.org/10.3389/fphys.2026.1893570
 - Association with this dataset: confirmed (data statement: paper: data collected by DLR publicly available via doi 10.17605/OSF.IO/YXRKE; the OSF record holds the data 'for the publication' with this pap [...]; N: 16 pilots recruited, 2 excluded (sleepiness), final sample 14 / deposit Current exact main: 14 subjects; nirs14, eeg14; task: flight-simulator task with an adapted n-back (0- to 3-back) and a monitoring task, 5-min blocks / deposit Current tasks {"nback": 14}; device: NIRx NIRSport2, 8 sources, 7 detectors, 8 short-distance channels, 10 Hz / deposit Current NIRS metadata: {"Manufacturer": {"NIRx Medizintechnik GmbH": [...]; authors: Hamann A. et al. (Frontiers in Physiology 2026) / deposit Authors: Rankova, Carstengerdes, Hamann (OSF creators)).
 - Checked against this deposit at commit 7846e4c80568 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.3389_fphys.2026.1893570.pdf, sourcedata/paper/10.3389_fphys.2026.1893570.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Copy in this deposit: sourcedata/paper/10.3389_fphys.2026.1893570.txt (CC-BY; see sourcedata/paper/LICENSE.txt). The PDF is not included.
 - Agrees (9): device.make (NIRx); device.sampling_rate_hz (10); placement.n_sources (8); participants.age_mean (35.6); participants.age_sd (6); participants.age_range (27, 49); participants.age_unit (years); eeg.make (Brain Products); eeg.sampling_rate_hz (500).
 - Filled in from the paper (2): ManufacturersModelName = NIRSport2 in *_nirs.json (14 files) (doi:10.3389/fphys.2026.1893570, page 4, paragraph 20); EthicsApprovals = The study was approved by the medical ethics commission of the North Rhine State Chamber of Physicians, Germany (No. 202 [...] in dataset_description.json (doi:10.3389/fphys.2026.1893570, page 3, paragraph 16).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (6): device.short_separation (yes); device.n_short (8); placement.holder (combined EEG-fNIRS montage (optodes between the EEG electrodes)); placement.regions (left dorsolateral prefrontal cortex, right dorsolateral prefrontal cortex); participants.population (adults); eeg.model (LiveAmp-32).
