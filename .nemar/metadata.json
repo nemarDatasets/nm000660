@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimethod data on mental workload in pilots",
-  "description": "Simultaneous raw EEG (BrainVision) and fNIRS (SNIRF) recordings from 14 male airline pilots performing an adapted n-back task (0- to 3-back) together with an altitude-monitoring task in an A320 flight simulator at DLR Braunschweig. The session lasted about 60 minutes in eight blocks of about five minutes. The dataset supports the study of physiological markers of mental workload in the cockpit, and is a BIDS conversion of the OSF release for the associated Frontiers in Physiology paper.",
-  "methods_description": "Pilots flew a simplified cruise flight in the AVES A320 simulator, performing an auditory heading-command n-back task and an altitude-monitoring task in parallel across 8 blocks. EEG was recorded with a Brain Products LiveAmp-32 at 500 Hz with online reference FCz, and fNIRS was recorded simultaneously and saved as SNIRF.",
+  "description": "Simultaneous raw EEG (BrainVision) and fNIRS (SNIRF) recordings from 14 male airline pilots performing an adapted n-back task together with an altitude-monitoring task in an A320 flight simulator. The session lasted about 60 minutes and was divided into eight blocks of 0-back to 3-back working-memory load. The dataset is a BIDS conversion of an OSF release supporting a multimethod study of physiological indicators of mental workload in the cockpit.",
+  "methods_description": "Pilots flew a simplified cruise flight in the AVES A320 simulator at DLR Braunschweig. They set the aircraft heading from auditory commands according to the n-back level while maintaining altitude. EEG was recorded with a Brain Products LiveAmp-32 at 500 Hz with online reference FCz, and fNIRS was recorded simultaneously.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,16 +24,18 @@
       "term": "mental workload"
     },
     {
-      "term": "n-back task"
+      "term": "pilots"
     },
     {
-      "term": "pilots"
+      "term": "n-back task"
     },
     {
       "term": "flight simulator"
     },
     {
-      "term": "multimethod"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -89,5 +91,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "d6d3cb273ced791b2449311ca1bfa689fb991d6cfd63dff91ee48d20dba86dbf"
+  "source_hash": "63273130c74f659b28c2a345fc343e1d44e1ad9029f507865b5844d23ce621d0"
 }
