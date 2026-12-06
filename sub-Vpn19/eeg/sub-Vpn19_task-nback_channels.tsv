@@ -1,36 +1,36 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-Fp1	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-Fz	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-F3	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-F7	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-FT9	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-FC5	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-FC1	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-C3	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-T7	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-TP9	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-CP5	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-CP1	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-Pz	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-P3	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-P7	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-O1	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-Oz	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-O2	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-P4	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-P8	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-TP10	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-CP6	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-CP2	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-Cz	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-C4	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-T8	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-FT10	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-FC6	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-FC2	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-F4	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-F8	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-Fp2	EEG	µV	0.0	131.0	ElectroEncephaloGram	500.0	good	n/a
-x_dir	MISC	n/a	0.0	131.0	LiveAmp built-in accelerometer, x axis (header unit mg = 0.001 g)	500.0	good	n/a
-y_dir	MISC	n/a	0.0	131.0	LiveAmp built-in accelerometer, y axis (header unit mg = 0.001 g)	500.0	good	n/a
-z_dir	MISC	n/a	0.0	131.0	LiveAmp built-in accelerometer, z axis (header unit mg = 0.001 g)	500.0	good	n/a
+Fp1	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+Fz	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+F3	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+F7	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+FT9	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	bad	Electrode not mounted: the paper states that six electrodes around the ears were left out to account for the eye-tracking glasses (26 of the 32 channels were used). The paper does not name them; these six channels were identified from the data, because their first differences are identical to one another in all 14 recordings (correlation about 1.0 over eight 20-s windows per recording), unlike the 26 other channels.
+FC5	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+FC1	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+C3	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+T7	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	bad	Electrode not mounted: the paper states that six electrodes around the ears were left out to account for the eye-tracking glasses (26 of the 32 channels were used). The paper does not name them; these six channels were identified from the data, because their first differences are identical to one another in all 14 recordings (correlation about 1.0 over eight 20-s windows per recording), unlike the 26 other channels.
+TP9	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	bad	Electrode not mounted: the paper states that six electrodes around the ears were left out to account for the eye-tracking glasses (26 of the 32 channels were used). The paper does not name them; these six channels were identified from the data, because their first differences are identical to one another in all 14 recordings (correlation about 1.0 over eight 20-s windows per recording), unlike the 26 other channels.
+CP5	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+CP1	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+Pz	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+P3	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+P7	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+O1	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+Oz	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+O2	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+P4	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+P8	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+TP10	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	bad	Electrode not mounted: the paper states that six electrodes around the ears were left out to account for the eye-tracking glasses (26 of the 32 channels were used). The paper does not name them; these six channels were identified from the data, because their first differences are identical to one another in all 14 recordings (correlation about 1.0 over eight 20-s windows per recording), unlike the 26 other channels.
+CP6	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+CP2	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+Cz	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+C4	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+T8	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	bad	Electrode not mounted: the paper states that six electrodes around the ears were left out to account for the eye-tracking glasses (26 of the 32 channels were used). The paper does not name them; these six channels were identified from the data, because their first differences are identical to one another in all 14 recordings (correlation about 1.0 over eight 20-s windows per recording), unlike the 26 other channels.
+FT10	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	bad	Electrode not mounted: the paper states that six electrodes around the ears were left out to account for the eye-tracking glasses (26 of the 32 channels were used). The paper does not name them; these six channels were identified from the data, because their first differences are identical to one another in all 14 recordings (correlation about 1.0 over eight 20-s windows per recording), unlike the 26 other channels.
+FC6	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+FC2	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+F4	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+F8	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+Fp2	EEG	µV	n/a	n/a	ElectroEncephaloGram	500.0	good	n/a
+x_dir	MISC	n/a	n/a	n/a	LiveAmp built-in accelerometer, x axis (unit in the BrainVision header: mg, 0.001 g)	500.0	good	n/a
+y_dir	MISC	n/a	n/a	n/a	LiveAmp built-in accelerometer, y axis (unit in the BrainVision header: mg, 0.001 g)	500.0	good	n/a
+z_dir	MISC	n/a	n/a	n/a	LiveAmp built-in accelerometer, z axis (unit in the BrainVision header: mg, 0.001 g)	500.0	good	n/a

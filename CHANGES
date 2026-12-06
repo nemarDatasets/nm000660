@@ -1,3 +1,14 @@
+1.0.18 2026-12-06
+  - sourcedata/: the six ZIP archives of the OSF release (EEG_raw_data, EEG_processed_data, fNIRS_raw, fnirs_data_matlab, Eyetracking_data, Demographics_Performance_Subjective), MANIFEST.tsv, EXCLUDED.tsv, subject_map.tsv and the plain-text copy of the paper (sourcedata/paper/) were removed. The identifier screen could not completely read one of the archives (publication review of 2026-12-04). The archives remain available from the cited OSF record; the three upstream text files stay. sourcedata/README rewritten.
+  - code/: the folders qc, review, paper_match, pipeline, track2 and summary.json were removed (campaign process records that referred to removed files); code/curation/ added; code/README rewritten.
+  - EEG channels.tsv (14 files): FT9, T7, TP9, TP10, T8 and FT10 marked bad (electrodes not mounted, see README); cutoff columns set to n/a (the headers state no filter); accelerometer channels carry the header unit mg.
+  - EEG events.tsv/events.json (14 files each): value now holds the trigger number of Stimulus and Response markers as recorded (it held running ids assigned by the reader), n/a for other markers; events.json describes each code as not documented upstream.
+  - EEG sidecars: TaskDescription, ManufacturersModelName (LiveAmp-32), SoftwareVersions, EEGReference (FCz), EEGPlacementScheme (10-20 system) added from the paper; HardwareFilters n/a.
+  - fNIRS channels.tsv (14 files): units V, short_channel column (8 short-distance pairs), 15 channel rows with practically no light marked bad; fNIRS sidecars: TaskDescription, SoftwareVersions, ShortChannelCount; fNIRS events.json written per recording (root task-nback_events.json removed because it mixed EEG and fNIRS codes).
+  - participants.json descriptions rewritten (the source archive is no longer in the tree).
+  - README rewritten in full (source record, participants against the paper, tasks, preprocessing status, what was converted and left out, ethics, licence). Signal data (.eeg and SNIRF samples) unchanged.
+  - dataset_description.json: SourceDatasets states the retrieval state of the OSF project; HowToAcknowledge cites the record and the paper; GeneratedBy lists this pass. DatasetVersion and Version set to 1.0.18 (DatasetVersion said 1.0.3).
+
 1.0.17 2026-11-30
   - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.
   - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.

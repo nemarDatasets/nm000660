@@ -1,9 +1,0 @@
-Paper: Examining physiological parameters of mental workload in the cockpit: a multimethod approach
-DOI: https://doi.org/10.3389/fphys.2026.1893570
-Journal / year: Frontiers in Physiology 2026
-File: 10.3389_fphys.2026.1893570.pdf (sha256 6495c6311af12e3712af7433a617deb5a88831a2a0756963052270a7997821a8, 1876103 bytes)
-Downloaded from: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1893570/pdf (final URL https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2026.1893570/pdf)
-Version: publishedVersion
-Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-Source of the licence statement: OpenAlex work https://openalex.org/W7170185422 location https://doi.org/10.3389/fphys.2026.1893570 field "license" = 'cc-by'; retrieved 2026-11-05T11:16:21Z.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

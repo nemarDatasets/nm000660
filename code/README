@@ -1,11 +1,7 @@
-# code/ of this NEMAR deposit
+# code/ of this NEMAR dataset
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit e51079b965 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/osf_yxrke.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/osf_yxrke/ into a new directory (python + requirements.txt).
-- pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
-- review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
-- qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README. The PNG plots are not included; they can be regenerated with the conversion code.
-- processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
-- summary.json: conversion summary written by the converter.
-- Left out by the privacy screen (2 files): code/conversion/inputs/census_measure.json (date); code/conversion/inputs/census_row.json (date)
+- conversion/scripts/fnirs_bids and conversion/scripts/fnirs500: the converter that wrote the fNIRS part of the tree, as it was at commit e51079b965 (GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/osf_yxrke.json). conversion/inputs holds the census records it read. conversion/run.sh and conversion/reproduce.py show how it was run on the machine where the conversion was made; they expect the OSF archives under sourcedata/osf_yxrke/, which are not part of this copy (download them from the OSF record), and the scripts contain paths of that machine.
+- modalities/: the converter that added the EEG recordings (commit fcf7fc8e53) and eeg_report.json with the per-recording numbers it measured (sampling rate, samples, channel types, offsets in microvolts, mains frequency, events, synchronisation with the fNIRS events, data-copy check).
+- processing/: config.py and fnirs_pipeline.py, an optional one-command fNIRS processing script (see processing/README).
+- curation/: the scripts of the 1.0.18 pass (curate_nm000660.py rewrites the EEG channels.tsv, EEG events and sidecars and the fNIRS channels.tsv and sidecars from the recordings; curate2_nm000660.py writes the fNIRS events.json files, participants.json and the 1.0.18 entries of dataset_description.json).
+- Removed in 1.0.18: the quality-check, review, paper-comparison and deposit-pipeline folders of earlier versions (code/qc, code/review, code/paper_match, code/pipeline, code/track2, code/summary.json). They described the conversion process, referred to files that are no longer in the tree, and some of their figures (channel units, bad channels) are superseded by the channels.tsv files.

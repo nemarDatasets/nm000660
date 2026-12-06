@@ -1,25 +1,25 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label; the participant code of the OSF release (Vpn followed by the two-digit number)"
   },
   "age": {
-    "Description": "Age as given in the source (participants.tsv, or the recording file header)",
+    "Description": "Age in years at the time of the study, from column Alter of the release table Demographics_Performance_Subjective.csv",
     "Units": "year"
   },
   "sex": {
-    "Description": "Sex of the participant, from the release file sourcedata/osf_yxrke/Demographics_performance_subjective/Demographics_Performance_Subjective.zip (member Demographics_Performance_Subjective.csv, column 'Geschlecht'), recoded with the SPSS value labels in the same zip (Demographics_Performance_Subjective.sav: 0 = 'Weiblich', 1 = 'M\u00e4nnlich', 2 = 'Divers / Weitere')",
+    "Description": "Sex, from column Geschlecht of the release table, recoded with its SPSS value labels (0 = Weiblich, 1 = Männlich, 2 = Divers / Weitere)",
     "Levels": {
-      "F": "female (source code 0, 'Weiblich')",
-      "M": "male (source code 1, 'M\u00e4nnlich')",
-      "O": "other (source code 2, 'Divers / Weitere')"
+      "F": "female",
+      "M": "male",
+      "O": "other"
     }
   },
   "handedness": {
-    "Description": "Handedness of the participant, from the release file sourcedata/osf_yxrke/Demographics_performance_subjective/Demographics_Performance_Subjective.zip (member Demographics_Performance_Subjective.csv, column 'Hand'), recoded with the SPSS value labels in the same zip (Demographics_Performance_Subjective.sav: 0 = 'Linksh\u00e4ndig', 1 = 'Rechtsh\u00e4ndig', 2 = 'Beidh\u00e4ndig')",
+    "Description": "Handedness, from column Hand of the release table, recoded with its SPSS value labels (0 = Linkshändig, 1 = Rechtshändig, 2 = Beidhändig)",
     "Levels": {
-      "L": "left (source code 0, 'Linksh\u00e4ndig')",
-      "R": "right (source code 1, 'Rechtsh\u00e4ndig')",
-      "A": "both hands (source code 2, 'Beidh\u00e4ndig')"
+      "L": "left",
+      "R": "right",
+      "A": "both hands"
     }
   }
 }

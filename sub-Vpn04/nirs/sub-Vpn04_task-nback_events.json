@@ -1,0 +1,22 @@
+{
+  "onset": {
+    "Description": "Onset of the stimulus in seconds from the first sample of the SNIRF time vector (SNIRF stimulus onset minus time[0])",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Stimulus duration as stored in the SNIRF stim data; 10.0 s for all 1572 events of all 14 files; the release does not document it as an event length",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Name of the SNIRF stim group, i.e. the trigger code recorded by the NIRx system. The release readme states that these stimuli were modified by hand and do not correspond to those in the authors' MATLAB file; the meaning of the codes is not documented upstream",
+    "Levels": {
+      "1": "trigger code 1 as stored in the SNIRF file; meaning not documented upstream",
+      "2": "trigger code 2 as stored in the SNIRF file; meaning not documented upstream",
+      "8": "trigger code 8 as stored in the SNIRF file; meaning not documented upstream",
+      "128": "trigger code 128 as stored in the SNIRF file; meaning not documented upstream"
+    }
+  },
+  "value": {
+    "Description": "Stimulus amplitude as stored in the SNIRF stim data (1.0 for all events)"
+  }
+}

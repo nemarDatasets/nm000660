@@ -1,6 +1,6 @@
 onset	duration	trial_type	value	sample
-3.214	0.002	Comment/StartPrealloc	2	1607
-17.448	0.002	Comment/EndPrealloc	1	8724
-1578.356	0.002	New Segment/LostSamples: 4	4	789178
-2664.054	0.002	New Segment/LostSamples: 63	5	1332027
-2889.526	0.002	New Segment/LostSamples: 3	3	1444763
+3.214	0.002	Comment/StartPrealloc	n/a	1607
+17.448	0.002	Comment/EndPrealloc	n/a	8724
+1578.356	0.002	New Segment/LostSamples: 4	n/a	789178
+2664.054	0.002	New Segment/LostSamples: 63	n/a	1332027
+2889.526	0.002	New Segment/LostSamples: 3	n/a	1444763

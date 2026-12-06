@@ -1,38 +1,27 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event.",
-        "Levels": {
-            "1": "meaning not stated in the source",
-            "2": "meaning not stated in the source",
-            "8": "meaning not stated in the source",
-            "128": "meaning not stated in the source",
-            "Comment/EndPrealloc": "meaning not stated in the source",
-            "Comment/StartPrealloc": "meaning not stated in the source",
-            "New Segment/LostSamples: 1": "meaning not stated in the source",
-            "New Segment/LostSamples: 2": "meaning not stated in the source",
-            "New Segment/LostSamples: 2353": "meaning not stated in the source",
-            "New Segment/LostSamples: 259": "meaning not stated in the source",
-            "New Segment/LostSamples: 3": "meaning not stated in the source",
-            "New Segment/LostSamples: 4": "meaning not stated in the source",
-            "New Segment/LostSamples: 63": "meaning not stated in the source",
-            "Response/R  8": "meaning not stated in the source",
-            "Stimulus/S  1": "meaning not stated in the source",
-            "Stimulus/S  2": "meaning not stated in the source",
-            "Stimulus/S  8": "meaning not stated in the source"
-        }
+  "onset": {
+    "Description": "Onset of the marker, (BrainVision position - 1) / sampling frequency, counted from the first data point of the .eeg file",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Marker size in data points divided by the sampling frequency (all markers have size 1)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "BrainVision marker type and description as recorded in the .vmrk file, joined by \"/\" (marker types: Stimulus, Response, Comment, New Segment)",
+    "Levels": {
+      "Comment/EndPrealloc": "Comment marker with the text \"EndPrealloc\" as recorded by BrainVision Recorder; not documented upstream",
+      "Comment/StartPrealloc": "Comment marker with the text \"StartPrealloc\" as recorded by BrainVision Recorder; not documented upstream",
+      "Response/R  8": "Response marker \"R  8\" as recorded by BrainVision Recorder; the meaning of this code is not documented upstream",
+      "Stimulus/S  1": "Stimulus marker \"S  1\" as recorded by BrainVision Recorder; the meaning of this code is not documented upstream",
+      "Stimulus/S  2": "Stimulus marker \"S  2\" as recorded by BrainVision Recorder; the meaning of this code is not documented upstream",
+      "Stimulus/S  8": "Stimulus marker \"S  8\" as recorded by BrainVision Recorder; the meaning of this code is not documented upstream"
     }
+  },
+  "value": {
+    "Description": "Integer after the letter S or R in the description of Stimulus and Response markers, as recorded; n/a for other markers"
+  },
+  "sample": {
+    "Description": "Zero-based index of the marker data point in the .eeg file (BrainVision position minus 1)"
+  }
 }

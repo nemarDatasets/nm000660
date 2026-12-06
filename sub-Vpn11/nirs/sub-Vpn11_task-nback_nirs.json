@@ -1,11 +1,16 @@
 {
   "TaskName": "nback",
+  "TaskDescription": "Simulated cruise flight in the high-fidelity A320 cockpit simulator AVES (DLR Braunschweig); the pilot sat in the right seat (First Officer). The flight simulation lasted about 60 minutes and consisted of 8 task blocks of about 5 minutes. In each block two parallel cognitive tasks were performed: an adapted n-back task and a monitoring task. In the adapted n-back task the pilot set the aircraft heading according to auditory heading commands and the n-back level (0-back to 3-back; 13 heading commands per block, inter-stimulus interval mean 22 s, SD 3 s); the n-back level stayed constant within a block and levels were presented pseudo-randomized (each level twice, the same level never in two consecutive blocks). In the monitoring task the pilot monitored and maintained the altitude of the aircraft (initially 20,000 ft) and corrected deviations larger than 40 ft that the experimenter triggered. Description taken from the associated paper (doi:10.3389/fphys.2026.1893570, section 2.2).",
   "SamplingFrequency": 10.1725,
   "NIRSChannelCount": 50,
   "NIRSSourceOptodeCount": 8,
   "NIRSDetectorOptodeCount": 15,
+  "ShortChannelCount": 16,
   "RecordingDuration": 4539.48,
   "RecordingType": "continuous",
   "Manufacturer": "NIRx Medizintechnik GmbH",
-  "ManufacturersModelName": "NIRSport2"
+  "ManufacturersModelName": "NIRSport2",
+  "SoftwareVersions": "Aurora 2021.9",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a"
 }

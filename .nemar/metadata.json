@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimethod data on mental workload in pilots",
-  "description": "This dataset contains simultaneous neurophysiological recordings (fNIRS and EEG) from pilots performing an n-back working memory task at several load levels during simulated flight. It was collected to examine physiological indicators of mental workload in the cockpit. This NEMAR copy converts the public OSF release to BIDS (SNIRF for fNIRS, BrainVision for EEG) for 14 male participants.",
-  "methods_description": "fNIRS was recorded with a NIRx system at 760 and 850 nm (continuous-wave intensity, SNIRF). Raw EEG was recorded wirelessly at 500 Hz with a built-in accelerometer, without a hardware high-pass filter. Participants performed an n-back task during simulated flight, and events were derived from stimulus markers. The original release also includes eye tracking, performance, and subjective data.",
+  "description": "This dataset contains simultaneous EEG and fNIRS recordings of 14 male airline pilots who performed an adapted n-back task together with an altitude-monitoring task in a flight simulator (about 60 minutes in 8 blocks). It is a BIDS conversion of the OSF data release of Rankova, Carstengerdes and Hamann (doi:10.17605/OSF.IO/YXRKE) for the paper Hamann et al. 2026 (doi:10.3389/fphys.2026.1893570). The eye-tracking, performance and subjective data of the release are not part of this copy.",
+  "methods_description": "EEG was recorded with a Brain Products LiveAmp-32 (BrainVision Recorder 1.25) at 500 Hz, 32 channels of which 26 electrodes were used, with online reference FCz. fNIRS was recorded with a NIRx NIRSport2 (Aurora 2021.9) at about 10 Hz with 8 sources, 7 long-distance detectors and 8 short-distance detectors at 760 and 850 nm (continuous-wave intensity, SNIRF). Both datasets are raw, as deposited by the authors. Events are the markers of the recordings; their meaning is not documented upstream.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
