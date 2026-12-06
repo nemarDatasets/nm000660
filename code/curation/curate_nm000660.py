@@ -93,8 +93,8 @@ def eeg_sidecars(sub_dir, sub):
                 st = 'bad'
                 sd = ('Electrode not mounted: the paper states that six electrodes around the ears were left out to account for the '
                       'eye-tracking glasses (26 of the 32 channels were used). The paper does not name them; these six channels were '
-                      'identified from the data, because their first differences are identical to one another in all 14 recordings '
-                      '(correlation about 1.0 over eight 20-s windows per recording), unlike the 26 other channels.')
+                      'identified from the data, because in all 14 recordings their first differences are nearly identical to one another '
+                      '(median correlation over eight 20-s windows 0.78 to 1.00 per recording, against 0.03 to 0.23 among the 26 other channels).')
             else:
                 st, sd = 'good', NA
             out.append([name, 'EEG', 'µV', NA, NA, 'ElectroEncephaloGram', SF, st, sd])
