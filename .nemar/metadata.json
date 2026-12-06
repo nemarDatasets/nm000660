@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimethod data on mental workload in pilots",
-  "description": "This dataset contains simultaneous EEG and fNIRS recordings of 14 male airline pilots who performed an adapted n-back task together with an altitude-monitoring task in a flight simulator (about 60 minutes in 8 blocks). It is a BIDS conversion of the OSF data release of Rankova, Carstengerdes and Hamann (doi:10.17605/OSF.IO/YXRKE) for the paper Hamann et al. 2026 (doi:10.3389/fphys.2026.1893570). The eye-tracking, performance and subjective data of the release are not part of this copy.",
-  "methods_description": "EEG was recorded with a Brain Products LiveAmp-32 (BrainVision Recorder 1.25) at 500 Hz, 32 channels of which 26 electrodes were used, with online reference FCz. fNIRS was recorded with a NIRx NIRSport2 (Aurora 2021.9) at about 10 Hz with 8 sources, 7 long-distance detectors and 8 short-distance detectors at 760 and 850 nm (continuous-wave intensity, SNIRF). Both datasets are raw, as deposited by the authors. Events are the markers of the recordings; their meaning is not documented upstream.",
+  "description": "Simultaneous raw EEG (BrainVision) and fNIRS (SNIRF) recordings from 14 male airline pilots performing an adapted n-back task (0- to 3-back) together with an altitude-monitoring task in an A320 flight simulator at DLR Braunschweig. The session lasted about 60 minutes in eight blocks of about five minutes. The dataset supports the study of physiological markers of mental workload in the cockpit, and is a BIDS conversion of the OSF release for the associated Frontiers in Physiology paper.",
+  "methods_description": "Pilots flew a simplified cruise flight in the AVES A320 simulator, performing an auditory heading-command n-back task and an altitude-monitoring task in parallel across 8 blocks. EEG was recorded with a Brain Products LiveAmp-32 at 500 Hz with online reference FCz, and fNIRS was recorded simultaneously and saved as SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,10 +15,10 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
+      "term": "EEG"
     },
     {
-      "term": "EEG"
+      "term": "fNIRS"
     },
     {
       "term": "mental workload"
@@ -30,10 +30,10 @@
       "term": "pilots"
     },
     {
-      "term": "eye tracking"
+      "term": "flight simulator"
     },
     {
-      "term": "flight simulation"
+      "term": "multimethod"
     }
   ],
   "related_identifiers": [
@@ -87,8 +87,7 @@
     ".txt",
     ".vhdr",
     ".vmrk",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "f7344048dd59ae211b19b3040dcc4f0c597ba9457bed2b1bdbd4741a621e0b77"
+  "source_hash": "d6d3cb273ced791b2449311ca1bfa689fb991d6cfd63dff91ee48d20dba86dbf"
 }
