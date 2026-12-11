@@ -9,7 +9,7 @@ This copy contains the raw simultaneous EEG (BrainVision) and fNIRS (SNIRF) reco
 - Upstream record: OSF project yxrke, "Multimethod data on mental workload in pilots", DOI https://doi.org/10.17605/OSF.IO/YXRKE (DataCite publication year 2025; project created 2025-07-16, last modified 2026-03-06 according to the OSF API). The record carries no version number, so the converted state is pinned by the retrieval date 2026-11-04 and by the upstream file sizes listed in sourcedata/README.
 - Creators of the record: Rankova, Elena; Carstengerdes, Nils; Hamann, Anneke. These are the Authors in dataset_description.json.
 - Associated paper: Hamann A, Kneffel RJ, Cyrol D, Rankova E, Sammito S, Carstengerdes N (2026), doi:10.3389/fphys.2026.1893570. The paper states that the data collected by DLR are publicly available at the OSF DOI above; data collected by the German Air Force are not part of that record.
-- dataset_description.json cites the same DOI (doi:10.17605/osf.io/yxrke) and URL (https://doi.org/10.17605/OSF.IO/YXRKE) as SourceDatasets.
+- dataset_description.json cites the same bare DOI (10.17605/osf.io/yxrke) and URL (https://doi.org/10.17605/OSF.IO/YXRKE) as SourceDatasets.
 - No OpenNeuro dataset and no other NEMAR dataset holding these recordings was found when searching by DOI and by title on 2026-12-06.
 
 ## Licence
@@ -51,7 +51,7 @@ The licence stated by the source is CC BY 4.0 (DataCite rightsList: Creative Com
 ## What was converted and what was changed
 
 - Converted: 14 EEG recordings from EEG/EEG_raw_data.zip and 14 SNIRF recordings from fNIRS/fNIRS_raw.zip (one per participant), into BIDS 1.10 (BrainVision and SNIRF).
-- The .eeg signal files were copied without change. The BrainVision header and marker files were rewritten for the BIDS file names, and in the marker files the date of the "New Segment" time stamp was set to 1 January of the recording year (24 time stamps in 14 files). The free-text [Comment] section of the headers contains no text.
+- The .eeg signal files were copied without change. The BrainVision header and marker files were rewritten for the BIDS file names, and in the marker files the date of the "New Segment" time stamp was set to the placeholder date 1900-01-01 (24 time stamps in 14 files). The free-text [Comment] section of the headers contains no text.
 - In the SNIRF files only the metadata tags were changed: SubjectID was set to the participant code and MeasurementDate to 1 January of the recording year (2023 or 2024). The time of day (MeasurementTime) was kept. Signals, time vectors, probe and stimulus groups were not changed.
 - Sidecars, channels.tsv and events.tsv files were written by the conversion tools and rewritten in this curation pass from the recording headers and markers (see CHANGES and code/curation/).
 - derivatives/fnirs-montage/ holds optode positions of the fNIRS recordings in fsaverage space. It was computed by a separate tool from the nasion and ear landmarks stored in the SNIRF files; it is not data of the authors. Its README describes the method.
@@ -88,5 +88,6 @@ German Federal Ministry of Defense (basic funding), as stated in the paper: the 
 
 - sub-*/eeg and sub-*/nirs: the recordings, their channels.tsv, events.tsv and events.json files and sidecars.
 - derivatives/fnirs-montage/: see above.
+- derivatives/neuralreport/: 4-file automated BIDS quality-control summary (dataset_description.json, README.md, summary.json, report.html) generated during NEMAR curation under CC-BY-4.0; not part of the upstream OSF record.
 - sourcedata/: the three upstream text files and sourcedata/README (retrieval record, upstream file sizes).
 - code/: conversion code. code/conversion and code/modalities are the converters that produced this tree; they refer to the paths of the machine on which they ran and need the OSF archives that are not part of this copy, so they document the conversion and do not reproduce it by themselves. code/processing/ is an optional fNIRS processing script. code/curation/ holds the scripts of the 1.0.18 pass.

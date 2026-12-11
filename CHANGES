@@ -1,3 +1,8 @@
+1.0.19 2026-12-11
+  - dataset_description.json: stripped the 'doi:' prefix from SourceDatasets[0].DOI (now '10.17605/osf.io/yxrke') and updated Version and DatasetVersion to 1.0.19.
+  - BrainVision marker files (14 *_eeg.vmrk files): replaced year-level New Segment timestamps with the placeholder date 19000101000000000000 (24 markers) and updated README accordingly.
+  - Added 4-file automated BIDS quality-control summary under derivatives/neuralreport/ tracked in regular Git via .gitattributes, keeping all 44 existing archived objects unchanged.
+
 1.0.18 2026-12-06
   - sourcedata/: the six ZIP archives of the OSF release (EEG_raw_data, EEG_processed_data, fNIRS_raw, fnirs_data_matlab, Eyetracking_data, Demographics_Performance_Subjective), MANIFEST.tsv, EXCLUDED.tsv, subject_map.tsv and the plain-text copy of the paper (sourcedata/paper/) were removed. The identifier screen could not completely read one of the archives (publication review of 2026-12-04). The archives remain available from the cited OSF record; the three upstream text files stay. sourcedata/README rewritten.
   - code/: the folders qc, review, paper_match, pipeline, track2 and summary.json were removed (campaign process records that referred to removed files); code/curation/ added; code/README rewritten.

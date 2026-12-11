@@ -34,18 +34,18 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/osf.io/yxrke",
+      "DOI": "10.17605/osf.io/yxrke",
       "URL": "https://doi.org/10.17605/OSF.IO/YXRKE",
       "Version": "OSF project state retrieved 2026-11-04 (project last modified 2026-03-06; latest file upload 2025-07-25)"
     }
   ],
   "HowToAcknowledge": "Please cite the OSF data release (Rankova, E., Carstengerdes, N., Hamann, A., Multimethod data on mental workload in pilots, doi:10.17605/OSF.IO/YXRKE) and the associated paper (Hamann et al., 2026, Frontiers in Physiology 17:1893570, doi:10.3389/fphys.2026.1893570).",
-  "DatasetVersion": "1.0.18",
+  "DatasetVersion": "1.0.19",
   "EthicsApprovals": [
     "The study was approved by the medical ethics commission of the North Rhine State Chamber of Physicians, Germany (No. 2023190)"
   ],
   "Funding": [
     "German Federal Ministry of Defense (basic funding)"
   ],
-  "Version": "1.0.18"
+  "Version": "1.0.19"
 }

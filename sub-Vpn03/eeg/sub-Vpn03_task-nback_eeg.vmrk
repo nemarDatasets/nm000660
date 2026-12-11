@@ -9,7 +9,7 @@ DataFile=sub-Vpn03_task-nback_eeg.eeg
 ; <Size in data points>, <Channel number (0 = marker is related to all channels)>
 ; Fields are delimited by commas, some fields might be omitted (empty).
 ; Commas in type or description text are coded as "\1".
-Mk1=New Segment,,1,1,0,20230101000000000000
+Mk1=New Segment,,1,1,0,19000101000000000000
 Mk2=Comment,EndPrealloc,1687,1,0
 Mk3=Stimulus,S  1,315522,1,0
 Mk4=Stimulus,S  2,327524,1,0
@@ -58,7 +58,7 @@ Mk46=Stimulus,S  2,1027276,1,0
 Mk47=Stimulus,S  2,1036770,1,0
 Mk48=Stimulus,S  2,1048272,1,0
 Mk49=Stimulus,S  2,1061770,1,0
-Mk50=New Segment,LostSamples: 259,1061929,1,0,20230101000000000000
+Mk50=New Segment,LostSamples: 259,1061929,1,0,19000101000000000000
 Mk51=Stimulus,S  2,1071504,1,0
 Mk52=Stimulus,S  2,1083508,1,0
 Mk53=Stimulus,S  2,1094001,1,0
@@ -82,7 +82,7 @@ Mk70=Stimulus,S  2,1389048,1,0
 Mk71=Stimulus,S  2,1401052,1,0
 Mk72=Response,R  8,1414056,1,0
 Mk73=Stimulus,S  8,1425585,1,0
-Mk74=New Segment,LostSamples: 1,1459180,1,0,20230101000000000000
+Mk74=New Segment,LostSamples: 1,1459180,1,0,19000101000000000000
 Mk75=Stimulus,S  1,1500288,1,0
 Mk76=Stimulus,S  2,1509285,1,0
 Mk77=Stimulus,S  2,1523281,1,0

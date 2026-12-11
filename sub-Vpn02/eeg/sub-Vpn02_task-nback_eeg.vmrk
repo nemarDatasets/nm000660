@@ -9,9 +9,9 @@ DataFile=sub-Vpn02_task-nback_eeg.eeg
 ; <Size in data points>, <Channel number (0 = marker is related to all channels)>
 ; Fields are delimited by commas, some fields might be omitted (empty).
 ; Commas in type or description text are coded as "\1".
-Mk1=New Segment,,1,1,0,20240101000000000000
+Mk1=New Segment,,1,1,0,19000101000000000000
 Mk2=Comment,StartPrealloc,1608,1,0
 Mk3=Comment,EndPrealloc,8725,1,0
-Mk4=New Segment,LostSamples: 4,789179,1,0,20240101000000000000
-Mk5=New Segment,LostSamples: 63,1332028,1,0,20240101000000000000
-Mk6=New Segment,LostSamples: 3,1444764,1,0,20240101000000000000
+Mk4=New Segment,LostSamples: 4,789179,1,0,19000101000000000000
+Mk5=New Segment,LostSamples: 63,1332028,1,0,19000101000000000000
+Mk6=New Segment,LostSamples: 3,1444764,1,0,19000101000000000000
