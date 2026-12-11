@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimethod data on mental workload in pilots",
-  "description": "Simultaneous raw EEG (BrainVision) and fNIRS (SNIRF) recordings from 14 male airline pilots performing an adapted n-back task together with an altitude-monitoring task in an A320 flight simulator. The session lasted about 60 minutes and was divided into eight blocks of 0-back to 3-back working-memory load. The dataset is a BIDS conversion of an OSF release supporting a multimethod study of physiological indicators of mental workload in the cockpit.",
-  "methods_description": "Pilots flew a simplified cruise flight in the AVES A320 simulator at DLR Braunschweig. They set the aircraft heading from auditory commands according to the n-back level while maintaining altitude. EEG was recorded with a Brain Products LiveAmp-32 at 500 Hz with online reference FCz, and fNIRS was recorded simultaneously.",
+  "description": "Simultaneous raw EEG (BrainVision) and fNIRS (SNIRF) recordings from 14 male airline pilots performing an adapted n-back task (0- to 3-back) in parallel with an altitude-monitoring task in an A320 flight simulator at DLR Braunschweig. The dataset is a BIDS conversion of an OSF release and supports research on physiological markers of mental workload in the cockpit. It accompanies a multimethod study that also collected eye-tracking, performance and subjective data, which are not included in this copy.",
+  "methods_description": "Pilots flew a simplified cruise flight of about 60 minutes, divided into eight blocks of about 5 minutes. In each block they performed an auditory heading-command n-back task and an altitude-monitoring task. EEG was recorded with a Brain Products LiveAmp-32 at 500 Hz with online reference FCz, and fNIRS was recorded simultaneously.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,9 +33,9 @@
       "term": "flight simulator"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Aviation",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001359"
     }
   ],
   "related_identifiers": [
@@ -80,6 +80,7 @@
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -91,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "63273130c74f659b28c2a345fc343e1d44e1ad9029f507865b5844d23ce621d0"
+  "source_hash": "4c069c922735b677c68bad2a242ac0a42f9922d89f6fff6109bd3efd666f8f53"
 }
