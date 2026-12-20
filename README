@@ -20,14 +20,53 @@ The EEG BrainVision marker files retain marker positions and descriptions. Recor
 
 ## Directory layout
 
-- `LICENSE`
-- `README`
-- `CHANGES`
-- `dataset_description.json`
-- `participants.tsv`
-- `participants.json`
-- `code/`
-- `derivatives/neuralreport/`
-- `sourcedata/`
-- `sub-Vpn*/eeg/`
-- `sub-Vpn*/nirs/`
+The on-disk layout is:
+
+```
+.
+├── .bidsignore
+├── .nemar/metadata.json
+├── CHANGES
+├── LICENSE
+├── README
+├── dataset_description.json
+├── participants.json
+├── participants.tsv
+├── code/
+│   ├── README
+│   ├── conversion/
+│   │   ├── inputs/plan_row.json
+│   │   ├── reproduce.py
+│   │   ├── requirements.txt
+│   │   ├── run.sh
+│   │   └── scripts/
+│   │       ├── fnirs500/{census.py,census_build.py,census_curation.py,census_fields.py,census_meta.py,census_positions.py,classify.py,common.py,containers_report.py,download.py,figshare_details.py,harvest_sources.py,literature500.py,manifest.py,merge_extra.py,next_wave.py,open_containers.py,osf_children.py,papers_collect.py,papers_exa.py,papers_extract.py,papers_lib.py,papers_link.py,report.py,resolve_urls.py,verify.py,zenodo_harvest.py,zenodo_probe.py,zenodo_report.py}
+│   │       └── fnirs_bids/{__init__.py,bids_writer.py,configs/osf_yxrke.json,convert.py,dataset_text.py,gate.py,model.py,packet.py,privacy.py,readers.py,readers_table.py,readers_vendor.py,snirf_io.py,stage.py}
+│   ├── curation/{curate2_nm000660.py,curate_nm000660.py}
+│   ├── modalities/
+│   │   ├── README.md
+│   │   ├── eeg_report.json
+│   │   └── scripts/fnirs_modal/{__init__.py,anon.py,basetree.py,build.py,sync.py,text.py,verify.py,datasets/{__init__.py,common.py,osf_yxrke.py},writers.py}
+│   └── processing/{README,config.py,fnirs_pipeline.py}
+├── derivatives/
+│   ├── fnirs-montage/
+│   │   ├── README.md
+│   │   ├── dataset_description.json
+│   │   ├── montage_recordings.tsv
+│   │   ├── montages.tsv
+│   │   ├── montages/{channels.json,mb6ffe49b83802bf1_channels.tsv,mb6ffe49b83802bf1_optodes.tsv}
+│   │   └── sub-Vpn{01,02,03,04,05,06,08,11,14,16,17,18,19,20}/nirs/{sub-Vpn*_space-fsaverage_coordsystem.json,sub-Vpn*_space-fsaverage_optodes.tsv}
+│   └── neuralreport/{README.md,dataset_description.json,report.html,summary.json}
+├── sourcedata/
+│   ├── LICENCE-source.txt
+│   ├── README
+│   └── osf_yxrke/
+│       ├── EEG/EEG_raw_data_readme.txt
+│       ├── fNIRS/fNIRS_readme.txt
+│       └── excluded_participants_and_blocks.txt
+└── sub-Vpn{01,02,03,04,05,06,08,11,14,16,17,18,19,20}/
+    ├── eeg/{sub-Vpn*_task-nback_eeg.vhdr,sub-Vpn*_task-nback_eeg.vmrk,sub-Vpn*_task-nback_eeg.eeg,sub-Vpn*_task-nback_eeg.json,sub-Vpn*_task-nback_channels.tsv,sub-Vpn*_task-nback_events.tsv,sub-Vpn*_task-nback_events.json}
+    └── nirs/{sub-Vpn*_task-nback_nirs.snirf,sub-Vpn*_task-nback_nirs.json,sub-Vpn*_task-nback_channels.tsv,sub-Vpn*_task-nback_events.tsv,sub-Vpn*_task-nback_events.json,sub-Vpn*_coordsystem.json,sub-Vpn*_optodes.tsv}
+```
+
+Here `sub-Vpn*` expands to the 14 included participants `01`–`06`, `08`, `11`, `14`, and `16`–`20`; excluded IDs `07`, `09`, `10`, `12`, `13`, and `15` are not present. The `*` portions in the tree above are the corresponding participant ID and the literal `task-nback` stem shown by the files on disk.

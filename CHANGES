@@ -1,3 +1,7 @@
+1.0.21	2026-12-20
+  - Expanded README directory layout to enumerate the complete on-disk repository tree, including code, sourcedata, derivatives, and all participant files.
+  - Bumped dataset_description.json Version to 1.0.21.
+
 1.0.20	2026-12-20
   - Replaced the non-exact LICENSE with the official NEMAR CC-BY-4.0 text.
   - Removed all 24 BrainVision New Segment date fields from the 14 .vmrk files; marker positions and descriptions are unchanged.
