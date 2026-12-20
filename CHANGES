@@ -1,15 +1,15 @@
-1.0.20\t2026-12-20
-\t- Replaced the non-exact LICENSE with the official NEMAR CC-BY-4.0 text.
-\t- Removed all 24 BrainVision New Segment date fields from the 14 .vmrk files; marker positions and descriptions are unchanged.
-\t- Scrubbed workstation, cluster, login, worker, and private-copy references from code/ and sourcedata/; normalized dataset GeneratedBy metadata.
-\t- Corrected README recording totals, per-recording channel counts, sampling rates, and directory references.
-\t- Bumped dataset_description.json Version and DatasetVersion to 1.0.20.
+1.0.20	2026-12-20
+  - Replaced the non-exact LICENSE with the official NEMAR CC-BY-4.0 text.
+  - Removed all 24 BrainVision New Segment date fields from the 14 .vmrk files; marker positions and descriptions are unchanged.
+  - Scrubbed workstation, cluster, login, worker, and private-copy references from code/ and sourcedata/; normalized dataset GeneratedBy metadata.
+  - Corrected README recording totals, per-recording channel counts, sampling rates, and directory references.
+  - Bumped dataset_description.json Version and DatasetVersion to 1.0.20.
 
-1.0.19\t2026-12-11
-\t- Normalized the SourceDatasets DOI and updated dataset metadata.
-\t- Added the tracked neuralreport derivative summary.
+1.0.19	2026-12-11
+  - Normalized the SourceDatasets DOI and updated dataset metadata.
+  - Added the tracked neuralreport derivative summary.
 
-1.0.18\t2026-12-06
-\t- Rewrote sidecars, channel tables, events tables, participants metadata, and README from the retained recordings and source notes.
-\t- Added curation and processing documentation under code/.
-\t- Kept the 14 EEG BrainVision recordings and 14 fNIRS SNIRF recordings unchanged at signal level.
+1.0.18	2026-12-06
+  - Rewrote sidecars, channel tables, events tables, participants metadata, and README from the retained recordings and source notes.
+  - Added curation and processing documentation under code/.
+  - Kept the 14 EEG BrainVision recordings and 14 fNIRS SNIRF recordings unchanged at signal level.

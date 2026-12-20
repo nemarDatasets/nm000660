@@ -1,4 +1,4 @@
-"""Merge the OpenAlex/Exa/OSF-related lane outputs (R5/extra, subagent b098fd36) into R5/verify (idempotent).
+"""Merge the OpenAlex/Exa/OSF-related metadata outputs (R5/extra) into R5/verify (idempotent).
 
     python3 merge_extra.py R5
 
@@ -7,7 +7,7 @@
   (idempotent; survives a rebuild of candidates.jsonl by the main lane).
 - extra/verify/lists/<g>.jsonl -> verify/lists/x-<g>.jsonl; extra/verify/peeks/<g>.jsonl -> verify/peeks/x-<g>.jsonl;
   extra/lists/osf-related.jsonl -> verify/lists/osf-related.jsonl (classify keeps a non-empty list over an empty one).
-Copies are written to <name>.tmp and renamed, so a classify run never reads half a file. Prints a JSON summary.
+Copies are written to <name>.part and renamed, so a classify run never reads half a file. Prints a JSON summary.
 """
 import json
 import os
@@ -21,7 +21,7 @@ def read_jsonl(p):
 
 
 def atomic_copy(src, dst):
-    tmp = dst + '.tmp'
+    tmp = dst + '.part'
     shutil.copyfile(src, tmp)
     os.replace(tmp, dst)
 
@@ -43,7 +43,7 @@ def merge(r5):
                 rows.append(r)
                 have.add(r['cid'])
                 added += 1
-    tmp = os.path.join(v, 'candidates.jsonl.tmp')
+    tmp = os.path.join(v, 'candidates.jsonl.part')
     with open(tmp, 'w') as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + '\n')
