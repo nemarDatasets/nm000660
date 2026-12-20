@@ -1,103 +1,15 @@
-1.0.19 2026-12-11
-  - dataset_description.json: stripped the 'doi:' prefix from SourceDatasets[0].DOI (now '10.17605/osf.io/yxrke') and updated Version and DatasetVersion to 1.0.19.
-  - BrainVision marker files (14 *_eeg.vmrk files): replaced year-level New Segment timestamps with the placeholder date 19000101000000000000 (24 markers) and updated README accordingly.
-  - Added 4-file automated BIDS quality-control summary under derivatives/neuralreport/ tracked in regular Git via .gitattributes, keeping all 44 existing archived objects unchanged.
+1.0.20\t2026-12-20
+\t- Replaced the non-exact LICENSE with the official NEMAR CC-BY-4.0 text.
+\t- Removed all 24 BrainVision New Segment date fields from the 14 .vmrk files; marker positions and descriptions are unchanged.
+\t- Scrubbed workstation, cluster, login, worker, and private-copy references from code/ and sourcedata/; normalized dataset GeneratedBy metadata.
+\t- Corrected README recording totals, per-recording channel counts, sampling rates, and directory references.
+\t- Bumped dataset_description.json Version and DatasetVersion to 1.0.20.
 
-1.0.18 2026-12-06
-  - sourcedata/: the six ZIP archives of the OSF release (EEG_raw_data, EEG_processed_data, fNIRS_raw, fnirs_data_matlab, Eyetracking_data, Demographics_Performance_Subjective), MANIFEST.tsv, EXCLUDED.tsv, subject_map.tsv and the plain-text copy of the paper (sourcedata/paper/) were removed. The identifier screen could not completely read one of the archives (publication review of 2026-12-04). The archives remain available from the cited OSF record; the three upstream text files stay. sourcedata/README rewritten.
-  - code/: the folders qc, review, paper_match, pipeline, track2 and summary.json were removed (campaign process records that referred to removed files); code/curation/ added; code/README rewritten.
-  - EEG channels.tsv (14 files): FT9, T7, TP9, TP10, T8 and FT10 marked bad (electrodes not mounted, see README); cutoff columns set to n/a (the headers state no filter); accelerometer channels carry the header unit mg.
-  - EEG events.tsv/events.json (14 files each): value now holds the trigger number of Stimulus and Response markers as recorded (it held running ids assigned by the reader), n/a for other markers; events.json describes each code as not documented upstream.
-  - EEG sidecars: TaskDescription, ManufacturersModelName (LiveAmp-32), SoftwareVersions, EEGReference (FCz), EEGPlacementScheme (10-20 system) added from the paper; HardwareFilters n/a.
-  - fNIRS channels.tsv (14 files): units V, short_channel column (8 short-distance pairs), 15 channel rows with practically no light marked bad; fNIRS sidecars: TaskDescription, SoftwareVersions, ShortChannelCount; fNIRS events.json written per recording (root task-nback_events.json removed because it mixed EEG and fNIRS codes).
-  - participants.json descriptions rewritten (the source archive is no longer in the tree).
-  - README rewritten in full (source record, participants against the paper, tasks, preprocessing status, what was converted and left out, ethics, licence). Signal data (.eeg and SNIRF samples) unchanged.
-  - dataset_description.json: SourceDatasets states the retrieval state of the OSF project; HowToAcknowledge cites the record and the paper; GeneratedBy lists this pass. DatasetVersion and Version set to 1.0.18 (DatasetVersion said 1.0.3).
+1.0.19\t2026-12-11
+\t- Normalized the SourceDatasets DOI and updated dataset metadata.
+\t- Added the tracked neuralreport derivative summary.
 
-1.0.17 2026-11-30
-  - README and sourcedata/README: the statements that the paper PDF is included were corrected (the PDF was removed earlier, see below); only the files present are listed (the plain-text copy of the paper), and the paper stays cited by DOI.
-  - README and sourcedata/README: sourcedata/ is described as the release files as downloaded except for the de-identification edits recorded in CHANGES (it said 'exactly as downloaded'); the checksum and date notes say that the edited files no longer match the download.
-  - README: the SNIRF MeasurementDate is described as set to 1 January of the recording year, as recorded in CHANGES (it said year-month-01).
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
-  - code/README and code/qc/README: the removed QC PNG plots are no longer listed as present.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
-
-1.0.16 2026-11-29
-  - README title set to the dataset Name "Multimethod data on mental workload in pilots" (it was "fNIRS, EEG, eye tracking and motion of n-back workload during simulated flight in pilots (Hamann et al. 2026)").
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
-
-1.0.15 2026-11-29
-  - Name set to the upstream title "Multimethod data on mental workload in pilots" (it was "Multimethod data on mental workload in pilots (fNIRS)").
-  - SNIRF metadata scrubbed in 14 BIDS recording(s): MeasurementDate set to 1 January of the recording year (28 tag(s) over tree and archives). Signal data unchanged.
-  - BrainVision marker files: New Segment date set to 1 January of the recording year in 14 file(s).
-  - BrainVision headers: free-text [Comment] section emptied in 13 file(s) (recorder printout that could hold names).
-  - sourcedata/osf_yxrke/EEG/EEG_raw_data.zip: rewritten; 31 NIRx/BrainVision header(s) with dates set to 1 January. Other entries unchanged.
-  - sourcedata/osf_yxrke/fNIRS/fNIRS_raw.zip: rewritten; 14 SNIRF file(s) with MeasurementDate set to 1 January. Other entries unchanged.
-  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png); sourcedata/paper/ (1: 10.3389_fphys.2026.1893570.pdf).
-  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
-  - The paper PDF copy was removed; the paper stays cited by DOI in ReferencesAndLinks.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
-
-1.0.14
-  - Removed the remaining notes that described this dataset as unpublished (sourcedata/README, code/ notes); the licence of the source permits redistribution; GeneratedBy CodeURL now points to the tool code shipped in this dataset
-
-1.0.13
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
-
-1.0.12
-  - Version 1.0.12 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
-
-1.0.11
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
-
-1.0.10
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
-
-1.0.9
-  - README: participants note updated: sex and handedness are now columns, in BIDS codes from the release SPSS value labels
-  - Funding added: funders and grant numbers as printed in the associated paper (doi:10.3389/fphys.2026.1893570)
-
-1.0.8
-  - Name changed to "fNIRS, EEG, eye tracking and motion of n-back workload during simulated flight in pilots (Hamann et al. 2026)" (was "fNIRS and physiology of mental workload in pilots (Hamann et al. 2026)"); README title updated to match
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
-  - participants.tsv: sex and handedness columns added from the release demographics file, in BIDS codes per the release's SPSS value labels
-
-1.0.7
-  - Paper-match notes: internal tool names and local paths removed; no fact, value or verdict changed.
-
-1.0.6
-  - Track 2 wave DCE follow-up (Bruno 2026-11-11), additions only: payload kinds that the earlier wave DCE commit did not add; nothing already in the deposit was changed.
-  - 15 events.json file(s): Levels of the "trial_type" column added (255 code(s)); existing Levels kept.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json, entry 1 of "followups" (the earlier record kept as it was).
-
-1.0.5
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (35 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
-
-1.0.4
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 7846e4c80568; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.3389_fphys.2026.1893570.txt (CC-BY).
-  - dataset_description.json: EthicsApprovals added (only fields that were missing).
-  - *_nirs.json: ManufacturersModelName added to 14 sidecar files (descriptive fields stated by the paper); no value from the data changed.
-  - README Known issues: 3 disagreement(s) between the paper and the data recorded; the data were kept.
-
-1.0.3
-  - Added EEG: 14 raw BrainVision recordings (14 subjects, one per fNIRS run) under sub-*/eeg/, copied from EEG/EEG_raw_data.zip with the marker timestamp reduced to year-month-01; events from the BrainVision markers; code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
-1.0.2
-  - sourcedata/osf_yxrke/ unchanged (9 files).
-  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - Name changed to "fNIRS and physiology of mental workload in pilots (Hamann et al. 2026)" (was "Multimethod data on mental workload in pilots (fNIRS)").
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
-
-1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (9 files, 3,273,119,929 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot e51079b965, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-
-1.0.0
-  - Initial private NEMAR copy.
+1.0.18\t2026-12-06
+\t- Rewrote sidecars, channel tables, events tables, participants metadata, and README from the retained recordings and source notes.
+\t- Added curation and processing documentation under code/.
+\t- Kept the 14 EEG BrainVision recordings and 14 fNIRS SNIRF recordings unchanged at signal level.

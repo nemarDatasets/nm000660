@@ -1,7 +1,7 @@
 """nm000660 / osf_yxrke (Hamann et al., mental workload in pilots): raw EEG (BrainVision) of the fNIRS participants.
 
 Release: EEG/EEG_raw_data.zip with <nn>.vhdr/.vmrk/.eeg for 16 participants (Vpn<nn>); EEG/EEG_raw_data_readme.txt.
-Labels: 'Vpn' + <nn> -> deposit label through the deposit's own sourcedata/subject_map.tsv (14 of 16: the authors
+Labels: 'Vpn' + <nn> -> deposit label through the supplied subject mapping (14 of 16: the authors
 excluded Vpn12 and Vpn15 entirely, and they have no fNIRS file, so they are not in the deposit and are not added).
 One EEG recording per participant = the deposit's single fNIRS run (task nback, no run label).
 Files are copied by mne-bids (BrainVision), markers' 'New Segment' timestamp reduced by the deposit's date policy
