@@ -12,7 +12,7 @@ onset	duration	trial_type	value	sample
 853.078	0.002	Stimulus/S  2	2	426539
 878.090	0.002	Stimulus/S  2	2	439045
 899.092	0.002	Stimulus/S  2	2	449546
-921.096	0.002	Response/R  8	8	460548
+921.096	0.002	Response/R  8	108	460548
 944.132	0.002	Stimulus/S  8	8	472066
 1100.010	0.002	Stimulus/S  1	1	550005
 1123.018	0.002	Stimulus/S  2	2	561509
@@ -26,7 +26,7 @@ onset	duration	trial_type	value	sample
 1326.020	0.002	Stimulus/S  2	2	663010
 1345.004	0.002	Stimulus/S  2	2	672502
 1372.016	0.002	Stimulus/S  2	2	686008
-1398.024	0.002	Response/R  8	8	699012
+1398.024	0.002	Response/R  8	108	699012
 1422.068	0.002	Stimulus/S  8	8	711034
 1575.028	0.002	Stimulus/S  1	1	787514
 1594.022	0.002	Stimulus/S  2	2	797011
@@ -40,7 +40,7 @@ onset	duration	trial_type	value	sample
 1769.982	0.002	Stimulus/S  2	2	884991
 1791.972	0.002	Stimulus/S  2	2	895986
 1816.964	0.002	Stimulus/S  2	2	908482
-1842.956	0.002	Response/R  8	8	921478
+1842.956	0.002	Response/R  8	108	921478
 1872.024	0.002	Stimulus/S  8	8	936012
 2025.556	0.002	Stimulus/S  1	1	1012778
 2054.550	0.002	Stimulus/S  2	2	1027275
@@ -55,7 +55,7 @@ onset	duration	trial_type	value	sample
 2239.988	0.002	Stimulus/S  2	2	1119994
 2264.978	0.002	Stimulus/S  2	2	1132489
 2290.970	0.002	Stimulus/S  2	2	1145485
-2318.972	0.002	Response/R  8	8	1159486
+2318.972	0.002	Response/R  8	108	1159486
 2341.032	0.002	Stimulus/S  8	8	1170516
 2549.120	0.002	Stimulus/S  1	1	1274560
 2572.120	0.002	Stimulus/S  2	2	1286060
@@ -69,7 +69,7 @@ onset	duration	trial_type	value	sample
 2756.104	0.002	Stimulus/S  2	2	1378052
 2778.094	0.002	Stimulus/S  2	2	1389047
 2802.102	0.002	Stimulus/S  2	2	1401051
-2828.110	0.002	Response/R  8	8	1414055
+2828.110	0.002	Response/R  8	108	1414055
 2851.168	0.002	Stimulus/S  8	8	1425584
 2918.358	0.002	New Segment/LostSamples: 1	n/a	1459179
 3000.574	0.002	Stimulus/S  1	1	1500287
@@ -84,7 +84,7 @@ onset	duration	trial_type	value	sample
 3219.500	0.002	Stimulus/S  2	2	1609750
 3239.488	0.002	Stimulus/S  2	2	1619744
 3263.478	0.002	Stimulus/S  2	2	1631739
-3288.470	0.002	Response/R  8	8	1644235
+3288.470	0.002	Response/R  8	108	1644235
 3317.524	0.002	Stimulus/S  8	8	1658762
 3465.734	0.002	Stimulus/S  1	1	1732867
 3488.738	0.002	Stimulus/S  2	2	1744369
@@ -98,7 +98,7 @@ onset	duration	trial_type	value	sample
 3675.692	0.002	Stimulus/S  2	2	1837846
 3697.698	0.002	Stimulus/S  2	2	1848849
 3721.688	0.002	Stimulus/S  2	2	1860844
-3743.678	0.002	Response/R  8	8	1871839
+3743.678	0.002	Response/R  8	108	1871839
 3771.752	0.002	Stimulus/S  8	8	1885876
 3919.208	0.002	Stimulus/S  1	1	1959604
 3940.208	0.002	Stimulus/S  2	2	1970104
@@ -112,5 +112,5 @@ onset	duration	trial_type	value	sample
 4122.142	0.002	Stimulus/S  2	2	2061071
 4148.132	0.002	Stimulus/S  2	2	2074066
 4171.122	0.002	Stimulus/S  2	2	2085561
-4195.114	0.002	Response/R  8	8	2097557
+4195.114	0.002	Response/R  8	108	2097557
 4217.172	0.002	Stimulus/S  8	8	2108586

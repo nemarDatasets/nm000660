@@ -19,7 +19,7 @@
     }
   },
   "value": {
-    "Description": "Integer after the letter S or R in the description of Stimulus and Response markers, as recorded; n/a for other markers"
+    "Description": "Numeric marker code for Stimulus and Response markers (1, 2, 8 for Stimulus/S 1, S 2, S 8; 108 for Response/R 8 to avoid code collision); n/a for other markers"
   },
   "sample": {
     "Description": "Zero-based index of the marker data point in the .eeg file (BrainVision position minus 1)"
