@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimethod data on mental workload in pilots",
-  "description": "Simultaneous raw EEG (32 channels, 500 Hz) and fNIRS (10.17 Hz) recordings from 14 participants performing an adapted n-back task and an altitude-monitoring task in a flight simulator. The dataset supports research on mental workload in pilots using multimodal physiological measures. It is a BIDS conversion of the OSF release, with the associated paper published in Frontiers in Physiology.",
-  "methods_description": "EEG (BrainVision, 32 EEG + 3 MISC channels, 500 Hz) and fNIRS (SNIRF, 50 channels, ~10.17 Hz) were recorded simultaneously while participants performed an adapted n-back task and an altitude-monitoring task in a flight simulator. Recordings are raw, with no filtering, resampling, or cropping.",
+  "description": "This dataset contains raw simultaneous EEG (32 channels, 500 Hz) and fNIRS (about 10.17 Hz) recordings from 14 participants performing an adapted n-back task and an altitude-monitoring task in a flight simulator. It was collected to study physiological correlates of mental workload in pilots. The data are organized in BIDS and derive from the OSF release of the multimethod mental workload study.",
+  "methods_description": "Simultaneous EEG (BrainVision, 32 EEG channels plus 3 MISC, 500 Hz) and fNIRS (SNIRF, 50 channels, ~10.17 Hz) were recorded while pilots performed an adapted n-back task and an altitude-monitoring task in a flight simulator. Recordings are raw, with no filtering, resampling, or cropping.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -61,7 +61,7 @@
     },
     {
       "funder_name": "German Federal Ministry of Defense",
-      "award_title": "basic funding"
+      "award_title": "Basic funding"
     }
   ],
   "resource_type_general": "Dataset",
@@ -87,5 +87,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "dcd6e3cf3861e5def79e2362c05af783bd361b4dea66f26b70930812a1297c84"
+  "source_hash": "0c7bb5f53742c0b3ef8b8c54e0388d724924c97ee2051b2010f0d49223ebac7b"
 }
