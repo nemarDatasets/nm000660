@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimethod data on mental workload in pilots",
-  "description": "This dataset contains raw simultaneous EEG (32 channels, 500 Hz) and fNIRS (about 10.17 Hz) recordings from 14 participants performing an adapted n-back task and an altitude-monitoring task in a flight simulator. It was collected to study physiological correlates of mental workload in pilots. The data are organized in BIDS and derive from the OSF release of the multimethod mental workload study.",
-  "methods_description": "Simultaneous EEG (BrainVision, 32 EEG channels plus 3 MISC, 500 Hz) and fNIRS (SNIRF, 50 channels, ~10.17 Hz) were recorded while pilots performed an adapted n-back task and an altitude-monitoring task in a flight simulator. Recordings are raw, with no filtering, resampling, or cropping.",
+  "description": "Simultaneous EEG and fNIRS recordings from 14 pilots performing an adapted n-back task and an altitude-monitoring task in a flight simulator. The dataset supports research on physiological markers of mental workload in the cockpit. It provides raw BrainVision EEG (32 EEG channels, 500 Hz) and continuous-wave fNIRS SNIRF recordings in BIDS format.",
+  "methods_description": "EEG (BrainVision, 35 channels, 500 Hz) and continuous-wave fNIRS (50 channels, ~10.17 Hz) were recorded simultaneously while participants performed an adapted n-back task and an altitude-monitoring task in a flight simulator. Recordings are raw, with no filtering, resampling, or cropping.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,6 +31,11 @@
     },
     {
       "term": "flight simulator"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -61,7 +66,7 @@
     },
     {
       "funder_name": "German Federal Ministry of Defense",
-      "award_title": "Basic funding"
+      "award_title": "basic funding"
     }
   ],
   "resource_type_general": "Dataset",
@@ -87,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0c7bb5f53742c0b3ef8b8c54e0388d724924c97ee2051b2010f0d49223ebac7b"
+  "source_hash": "f41023079fc10d0784ea0eb124670b4bb1c264a59b7579f9caf6f1505e7ec296"
 }
