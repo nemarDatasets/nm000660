@@ -43,14 +43,14 @@ def git_show(T, rev, path):
     return p.stdout.decode('utf-8') if p.returncode == 0 else None
 
 
-def subject_map(T, rev, work_id):
+def participant_labels(T, rev, work_id):
     """source code -> BIDS label, from the supplied subject mapping."""
-    txt = git_show(T, rev, 'sourcedata/subject_map.tsv')
-    where = 'sourcedata/subject_map.tsv'
+    txt = git_show(T, rev, 'sourcedata/participant_labels.tsv')
+    where = 'sourcedata/participant_labels.tsv'
     if txt is None:
-        p = f'{R6}/<WORK_ID>/conv/subject_map.tsv'
+        p = f'{R6}/<WORK_ID>/conv/participant_labels.tsv'
         txt = open(p).read()
-        where = 'conv/subject_map.tsv'
+        where = 'conv/participant_labels.tsv'
     rows = list(csv.DictReader(txt.splitlines(), delimiter='\t'))
     if not rows or 'bids_label' not in rows[0]:
         raise ValueError(f'subject map without bids_label column ({where})')
@@ -95,8 +95,8 @@ class Ctx:
         self.report['base'] = {k: v for k, v in st.items() if k != 'keys'}
         self.policy, ev = anon.deposit_date_policy(self.base)
         self.report['date_policy'] = {'policy': self.policy, **ev}
-        self.submap, where = subject_map(self.T, self.rev, self.work_id)
-        self.report['subject_map'] = {'from': where, 'n': len(self.submap)}
+        self.submap, where = participant_labels(self.T, self.rev, self.work_id)
+        self.report['participant_labels'] = {'from': where, 'n': len(self.submap)}
         self.runs = nirs_runs(self.base)
         self.report['nirs_runs'] = len(self.runs)
         os.makedirs(self.tree, exist_ok=True)
@@ -116,7 +116,7 @@ class Ctx:
 
 CODE_README = """# code/modalities
 
-Converter used to add the {mods} recordings of the original release to this copy (lane modal1108,
+Converter used to add the {mods} recordings of the original release to this copy (conversion pipeline modal1108,
 repository modality converter). <modality>_report.json holds the per-recording numbers:
 sampling rate and samples, channel types, units check (median absolute value and offset-free amplitudes in microvolts),
 mains frequency from the spectrum, events, the shared-trigger check against the fNIRS events of the same run, and the

@@ -1,9 +1,9 @@
-"""Part D: download manifest of VERIFIED_TS open datasets (no GATED, no DUPLICATE), sizes and lanes.
+"""Part D: download manifest of VERIFIED_TS open datasets (no GATED, no DUPLICATE), sizes and groups.
 
     python3 manifest.py VERIFY_DIR OUT_DIR [--class CONTAINER_TO_PEEK] [--lane-prefix c-] [--verified-tsv PATH] [--lane-by-source]
 
 OUT_DIR/manifest.jsonl (one row per dataset, files with url/size/checksum), OUT_DIR/manifest.tsv (summary, sorted by size).
-Lanes: openneuro (S3), figshare, zenodo, osf, other. Files without a public URL are listed in `missing_url`.
+Groups: openneuro (S3), figshare, zenodo, osf, other. Files without a public URL are listed in `missing_url`.
 """
 import csv
 import glob

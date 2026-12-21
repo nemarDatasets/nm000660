@@ -6,7 +6,7 @@ This BIDS dataset contains the raw simultaneous EEG and fNIRS recordings from th
 
 There are 14 subjects and 0 sessions: `sub-Vpn01`, `02`, `03`, `04`, `05`, `06`, `08`, `11`, `14`, `16`, `17`, `18`, `19`, and `20`. The dataset contains 28 recordings total: 14 EEG BrainVision recordings (`.vhdr`, `.vmrk`, `.eeg`) and 14 fNIRS SNIRF recordings (`.snirf`), one EEG and one fNIRS recording per subject.
 
-Every EEG recording has 35 channels (32 EEG + 3 MISC) and a sampling rate of 500 Hz. Every fNIRS recording has 50 channels in `channels.tsv` and `*_nirs.json` (and 66 total channels including auxiliary streams reported by the SNIRF summary) at a sampling rate of 10.17 Hz (10.1725 Hz). Channel counts are stated by the per-recording `channels.tsv` files and sidecars.
+Every EEG recording has 35 channels (32 `EEG` + 3 `MISC`) and a sampling rate of 500 Hz. Every fNIRS recording has 50 `NIRSCWAMPLITUDE` channels in `channels.tsv` and `*_nirs.json` (and 66 total channels in SNIRF, including auxiliary streams) at a sampling rate of 10.1725 Hz (10.17 Hz). Channel counts are stated by the per-recording `channels.tsv` files and sidecars.
 
 The task label is `nback`. EEG and fNIRS were recorded simultaneously during an adapted n-back task and an altitude-monitoring task in a flight simulator. The recordings are raw: no filtering, resampling, cropping, or signal scaling was applied. The source notes exclude block 1 of Vpn01 and block 6 of Vpn20 from analysis; the deposited recordings remain complete.
 
@@ -25,6 +25,9 @@ The on-disk layout is:
 ```
 .
 ├── .bidsignore
+├── .gitattributes
+├── .gitignore
+├── .github/workflows/{bids-validation.yml,pr-merge.yml,version-check.yml}
 ├── .nemar/metadata.json
 ├── CHANGES
 ├── LICENSE

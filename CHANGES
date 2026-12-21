@@ -1,3 +1,8 @@
+1.0.23	2026-12-21
+  - Scrubbed internal processing infrastructure and private-copy wording from code documentation and generated text.
+  - Renamed the conversion label map to participant_labels.tsv and removed scheduler fields from the neural report summary.
+  - Documented NIRSCWAMPLITUDE channel counts and corrected the README directory layout; bumped Version to 1.0.23.
+
 1.0.22	2026-12-21
   - Disambiguated Response/R  8 numeric code (108) from Stimulus/S  8 (8) across EEG *_events.tsv and *_events.json tables; bumped Version to 1.0.22.
 

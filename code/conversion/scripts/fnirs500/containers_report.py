@@ -1,4 +1,4 @@
-"""Containers lane report: decisions, class changes vs a baseline classification, download totals, top new datasets.
+"""Containers processing report: decisions, class changes vs a baseline classification, download totals, top new datasets.
 
     python3 containers_report.py R5 BASELINE_TAG NEW_TAG > R5/containers/REPORT.md
 """
@@ -27,7 +27,7 @@ extra = {json.loads(x)['cid'] for x in open(os.path.join(R5, 'extra', 'verify', 
 
 out = []
 P = out.append
-P(f'# fNIRS containers lane report ({BASE} -> {NEW})\n')
+P(f'# fNIRS containers processing report ({BASE} -> {NEW})\n')
 P(f"VERIFIED_TS unique records: **{sb['by_class'].get('VERIFIED_TS')} -> {sn['by_class'].get('VERIFIED_TS')}** "
   f"(candidates {sb['candidates']} -> {sn['candidates']}).\n")
 ver_new = [r for c, r in new.items() if r['class'] == 'VERIFIED_TS' and base.get(c, {}).get('class') != 'VERIFIED_TS']
@@ -38,9 +38,9 @@ for r in ver_new:
     if why.startswith('opened VERIFIED_TS'):
         src['containers (downloaded + opened)'] += 1
     elif r['cid'] in extra:
-        src['OpenAlex/Exa/OSF-related lane (extra)'] += 1
+        src['OpenAlex/Exa/OSF-related processing (extra)'] += 1
     elif 'deep ' in why:
-        src['main lane deep peek'] += 1
+        src['main processing deep peek'] += 1
     else:
         src['other (osf-related lists / reclassification)'] += 1
 P(f'New VERIFIED_TS vs {BASE}: {len(ver_new)} ({dict(src)}); lost: {len(ver_lost)}.\n')
@@ -72,7 +72,7 @@ if dec:
     for cb, cnt in sorted(byc.items()):
         P(f'| {cb} | ' + ' | '.join(str(cnt.get(k, 0)) for k, _ in dc.most_common()) + ' |')
     P('')
-# downloads by the containers lane
+# downloads by the containers processing group
 tot_b, n_ok, n_bad, lanes = 0, 0, 0, collections.Counter()
 for f in glob.glob(os.path.join(R5, 'download', 'ledger', '*.claim')):
     try:
@@ -89,7 +89,7 @@ for f in glob.glob(os.path.join(R5, 'download', 'ledger', '*.claim')):
         n_bad += not rr.get('ok')
     except Exception:  # noqa: BLE001
         pass
-P('## Downloads by this lane\n')
+P('## Downloads by this processing group\n')
 P(f'Datasets claimed {sum(lanes.values())} (containers {lanes.get("c-", 0)}, recheck {lanes.get("r-", 0)}); complete {n_ok}, '
   f'incomplete {n_bad}; {tot_b / 1e12:.3f} TB on disk.\n')
 P('## New VERIFIED_TS (largest participant counts first)\n')

@@ -1,14 +1,14 @@
-"""Part D: checksummed, resumable streaming downloads of VERIFIED_TS open datasets (one Job per lane).
+"""Part D: checksummed, resumable streaming downloads of VERIFIED_TS open datasets (one worker per group).
 
     python3 download.py MANIFEST.jsonl LANE [--cap-tb N] [--floor-tb 20] [--threads 4]
 
-MANIFEST rows: {cid, source, target_dir, total_bytes, files: [{name, url, size, checksum}]}; a Job takes rows whose
+MANIFEST rows: {cid, source, target_dir, total_bytes, files: [{name, url, size, checksum}]}; a worker takes rows whose
 `lane` == LANE, smallest datasets first (largest last). Per file: stream to <path>.part (Range-resume when the server
 supports it), hash while streaming (md5/sha256 from the repository; size-only when none is published), atomic rename on
 match, mismatch -> <path>.bad-<stamp> kept aside and the file retried once. Per dataset: receipt.json (+ DONE when every
-file verified). Global guards, checked before every dataset: free space on the group Ceph >= floor (default 20 TB,
+file verified). Global guards, checked before every dataset: free space on shared storage >= floor (default 20 TB,
 PAUSED_FLOOR_<lane> written) and, only when --cap-tb is given, bytes claimed by all lanes <= cap (PAUSED_CAP_<lane>).
-There is no default cap (the 2 TB default was lifted on 2026-11-03; it paused lanes on other lanes' claims).
+There is no default cap (the 2 TB default was lifted on 2026-11-03; it paused processing groups on other groups' claims).
 """
 import concurrent.futures as cf
 import hashlib
@@ -48,7 +48,7 @@ def claimed_identities(exclude_key=None):
 
 
 def committed_bytes():
-    """Bytes claimed by every lane: sum of total_bytes of datasets with a claim file (started or done)."""
+    """Bytes claimed by every processing group: sum of total_bytes of datasets with a claim file (started or done)."""
     tot = 0
     for fn in os.listdir(LEDGER):
         if fn.endswith('.claim'):
@@ -292,8 +292,8 @@ def fetch_file(f, target):
 def main():
     rows = [json.loads(x) for x in open(MAN) if x.strip()]
     rows = [r for r in rows if r.get('lane') == LANE and MINDS < r['total_bytes'] <= MAXDS or (MINDS == 0 and r.get('lane') == LANE and r['total_bytes'] == 0)]
-    rows.sort(key=lambda r: r['total_bytes'], reverse=bool(os.environ.get('LARGEST_FIRST')))   # helper lanes work from the other end
-    log('lane', LANE, 'datasets', len(rows), 'bytes', sum(r['total_bytes'] for r in rows), 'cap', CAP, 'floor', FLOOR)
+    rows.sort(key=lambda r: r['total_bytes'], reverse=bool(os.environ.get('LARGEST_FIRST')))   # processing workers work from the other end
+    log('processing group', LANE, 'datasets', len(rows), 'bytes', sum(r['total_bytes'] for r in rows), 'cap', CAP, 'floor', FLOOR)
     for r in rows:
         key = claim_key(r['cid'])
         claim = os.path.join(LEDGER, key + '.claim')
@@ -308,7 +308,7 @@ def main():
             pre = os.environ.get('TAKE_OVER_PREFIX')
             if owner and owner != os.environ.get('JOB_NAME') and not os.environ.get('TAKE_OVER_CLAIMS') and \
                     not (pre and owner.startswith(pre)):
-                log('claimed by another Job, skip', r['cid'], owner)
+                log('claimed by another worker, skip', r['cid'], owner)
                 continue
         else:
             if dataset_identity(r['cid']) in claimed_identities(key) and not os.environ.get('TAKE_OVER_CLAIMS'):
@@ -324,10 +324,10 @@ def main():
                     f"{time.strftime('%FT%TZ', time.gmtime())} free {free_bytes()} - {r['total_bytes']} < floor {FLOOR}\n")
                 log('FLOOR reached; stop before', r['cid'])
                 break
-            try:                          # exclusive create: two Jobs can never claim the same dataset
+            try:                          # exclusive create: two workers can never claim the same dataset
                 fd = os.open(claim, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o664)
             except FileExistsError:
-                log('claimed concurrently by another Job, skip', r['cid'])
+                log('claimed concurrently by another worker, skip', r['cid'])
                 continue
             with os.fdopen(fd, 'w') as fh:
                 json.dump({'cid': r['cid'], 'total_bytes': r['total_bytes'], 'lane': LANE, 'job': os.environ.get('JOB_NAME'),
@@ -354,7 +354,7 @@ def main():
         if ok:
             open(done, 'w').write(rec['time'] + '\n')
         log('dataset', r['cid'], 'ok' if ok else 'INCOMPLETE', rec['bytes'], 'bytes', rec['seconds'], 's')
-    log('lane done', LANE)
+    log('processing group done', LANE)
 
 
 if __name__ == '__main__':

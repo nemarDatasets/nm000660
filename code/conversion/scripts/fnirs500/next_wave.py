@@ -1,11 +1,11 @@
-"""Next containers download wave: CONTAINER_TO_PEEK rows that no earlier wave queued and no lane claimed.
+"""Next containers download wave: CONTAINER_TO_PEEK rows that no earlier wave queued and no group claimed.
 
     python3 next_wave.py MANIFEST.jsonl LEDGER_DIR OUT.jsonl QUEUED.jsonl [QUEUED.jsonl ...]
     python3 next_wave.py --auto CONTAINERS_DIR MANIFEST.jsonl LEDGER_DIR
 
 --auto (run after every decide pass by wave_loop.sh): queued = CONTAINERS_DIR/manifest/manifest-wave*.jsonl +
-CONTAINERS_DIR/manifest-recheck/manifest-r*.jsonl; new rows go to manifest-wave<N+1>.jsonl with lanes c<N+1>-<source>;
-nothing is written when no row is new. Prints {wave, path, rows, bytes, lanes}.
+CONTAINERS_DIR/manifest-recheck/manifest-r*.jsonl; new rows go to manifest-wave<N+1>.jsonl with groups c<N+1>-<source>;
+nothing is written when no row is new. Prints {wave, path, rows, bytes, groups}.
 
 MANIFEST.jsonl is manifest.py output for --class CONTAINER_TO_PEEK (current verify/verified.tsv). A row is kept when
 it has files, its cid and its dataset identity (common.dataset_identity: doi:/dataverse:/dryad:doi: spellings, case)
