@@ -14,7 +14,6 @@ The task label is `nback`. EEG and fNIRS were recorded simultaneously during an 
 
 ## Source and licence
 
-The source is OSF project `yxrke`, cited by DOI above. The source release is licensed CC-BY-4.0; see `LICENSE` and `sourcedata/LICENCE-source.txt`. The three source text files retained in `sourcedata/osf_yxrke/` document the source release and exclusions. Source archives and unrelated eye-tracking, performance, subjective, demographic, and processed analysis files are not included in this dataset.
 
 ## Data notes
 
