@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimethod data on mental workload in pilots",
-  "description": "Simultaneous raw EEG (32 channels, 500 Hz) and fNIRS (50 CW amplitude channels, ~10.17 Hz) recordings from 14 pilots performing an adapted n-back task and an altitude-monitoring task in a flight simulator. The dataset supports research on physiological markers of mental workload in the cockpit. It is a BIDS conversion of the OSF release, with one EEG and one fNIRS recording per participant.",
-  "methods_description": "EEG (BrainVision, 32 EEG channels plus 3 MISC channels, 500 Hz) and fNIRS (SNIRF, continuous-wave amplitude, 10.17 Hz) were recorded simultaneously while pilots performed an adapted n-back task and an altitude-monitoring task in a flight simulator. Recordings are raw, with no filtering, resampling, or cropping applied.",
+  "description": "Simultaneous EEG and fNIRS recordings from 14 pilots performing an adapted n-back task and an altitude-monitoring task in a flight simulator, collected to study the physiological correlates of mental workload in the cockpit. The BIDS release contains raw 32-channel EEG (BrainVision, 500 Hz) and continuous-wave fNIRS (SNIRF) data for each participant, with events, channel tables and optode montage information.",
+  "methods_description": "EEG (35 channels including 3 MISC, 500 Hz) and continuous-wave fNIRS (50 amplitude channels, ~10.17 Hz) were recorded simultaneously while pilots performed an adapted n-back task and an altitude-monitoring task in a flight simulator. Recordings are raw, with no filtering, resampling or cropping applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,6 +31,11 @@
     },
     {
       "term": "flight simulator"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -71,7 +76,7 @@
     "nirs"
   ],
   "sizes": [
-    "9.98 GB (68 files)"
+    "9.98 GB (65 files)"
   ],
   "formats": [
     ".eeg",
@@ -87,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "56edb4fbb9837570b6199c0a2db3d67bcf32212045919ef5481ced2a223e85d8"
+  "source_hash": "b4761f77ad887e725c02c1bac88993180079fc004198b4794f8ee52cee4fd5d5"
 }
