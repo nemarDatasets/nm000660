@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimethod data on mental workload in pilots",
-  "description": "This dataset provides raw simultaneous EEG and fNIRS recordings from 14 pilots performing an adapted n-back task and an altitude-monitoring task in a flight simulator. It supports research on physiological markers of mental workload in the cockpit. Data are organized in BIDS, with BrainVision EEG (35 channels, 500 Hz) and SNIRF fNIRS (50 channels, ~10.17 Hz) recordings per participant.",
-  "methods_description": "EEG (32 EEG and 3 MISC channels, 500 Hz) and continuous-wave fNIRS (50 channels, 10.17 Hz) were recorded simultaneously while participants performed an adapted n-back task and an altitude-monitoring task in a flight simulator. Recordings are raw, with no filtering, resampling, or cropping applied.",
+  "description": "Simultaneous EEG and fNIRS recordings from 14 pilots performing an adapted n-back task and an altitude-monitoring task in a flight simulator, collected to study the physiological correlates of mental workload. The BIDS dataset contains raw 32-channel EEG (BrainVision, 500 Hz) and 50-channel continuous-wave fNIRS (SNIRF, about 10.17 Hz) recordings, with channel quality annotations and derived montage information. It is a BIDS conversion of the OSF release; eye-tracking, performance and subjective data are not included.",
+  "methods_description": "EEG (32 EEG channels plus 3 MISC channels, 500 Hz) and continuous-wave fNIRS (50 channels, about 10.17 Hz) were recorded simultaneously while pilots performed an adapted n-back task and an altitude-monitoring task in a flight simulator. Recordings are raw, with no filtering, resampling or cropping applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,6 +31,11 @@
     },
     {
       "term": "flight simulator"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -61,7 +66,7 @@
     },
     {
       "funder_name": "German Federal Ministry of Defense",
-      "award_title": "basic funding"
+      "award_title": "Basic funding"
     }
   ],
   "resource_type_general": "Dataset",
@@ -71,7 +76,7 @@
     "nirs"
   ],
   "sizes": [
-    "9.98 GB (65 files)"
+    "4.02 GB (42 files)"
   ],
   "formats": [
     ".eeg",
@@ -87,5 +92,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "a19a1b5526b7c2133a04e223a60b7692475ba146f9fa9d290d0467aab2669acc"
+  "source_hash": "0ca0e5542a3efa8aa183b32f131384bc8a939eb1be9ca8a8188af2799b021cc8"
 }
