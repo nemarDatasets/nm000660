@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Multimethod data on mental workload in pilots",
-  "description": "Simultaneous EEG and fNIRS recordings from 14 pilots performing an adapted n-back task and an altitude-monitoring task in a flight simulator, collected to study the physiological correlates of mental workload in the cockpit. The BIDS release contains raw 32-channel EEG (BrainVision, 500 Hz) and continuous-wave fNIRS (SNIRF) data for each participant, with events, channel tables and optode montage information.",
-  "methods_description": "EEG (35 channels including 3 MISC, 500 Hz) and continuous-wave fNIRS (50 amplitude channels, ~10.17 Hz) were recorded simultaneously while pilots performed an adapted n-back task and an altitude-monitoring task in a flight simulator. Recordings are raw, with no filtering, resampling or cropping applied.",
+  "description": "This dataset provides raw simultaneous EEG and fNIRS recordings from 14 pilots performing an adapted n-back task and an altitude-monitoring task in a flight simulator. It supports research on physiological markers of mental workload in the cockpit. Data are organized in BIDS, with BrainVision EEG (35 channels, 500 Hz) and SNIRF fNIRS (50 channels, ~10.17 Hz) recordings per participant.",
+  "methods_description": "EEG (32 EEG and 3 MISC channels, 500 Hz) and continuous-wave fNIRS (50 channels, 10.17 Hz) were recorded simultaneously while participants performed an adapted n-back task and an altitude-monitoring task in a flight simulator. Recordings are raw, with no filtering, resampling, or cropping applied.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,11 +31,6 @@
     },
     {
       "term": "flight simulator"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -92,5 +87,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b4761f77ad887e725c02c1bac88993180079fc004198b4794f8ee52cee4fd5d5"
+  "source_hash": "a19a1b5526b7c2133a04e223a60b7692475ba146f9fa9d290d0467aab2669acc"
 }
