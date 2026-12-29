@@ -68,13 +68,6 @@ The on-disk layout is:
 │   │   ├── montages/{channels.json,mb6ffe49b83802bf1_channels.tsv,mb6ffe49b83802bf1_optodes.tsv}
 │   │   └── sub-Vpn{01,02,03,04,05,06,08,11,14,16,17,18,19,20}/nirs/{sub-Vpn*_space-fsaverage_coordsystem.json,sub-Vpn*_space-fsaverage_optodes.tsv}
 │   └── neuralreport/{README.md,dataset_description.json,report.html,summary.json}
-├── sourcedata/
-│   ├── LICENCE-source.txt
-│   ├── README
-│   └── osf_yxrke/
-│       ├── EEG/EEG_raw_data_readme.txt
-│       ├── fNIRS/fNIRS_readme.txt
-│       └── excluded_participants_and_blocks.txt
 └── sub-Vpn{01,02,03,04,05,06,08,11,14,16,17,18,19,20}/
     ├── eeg/{sub-Vpn*_task-nback_eeg.vhdr,sub-Vpn*_task-nback_eeg.vmrk,sub-Vpn*_task-nback_eeg.eeg,sub-Vpn*_task-nback_eeg.json,sub-Vpn*_task-nback_channels.tsv,sub-Vpn*_task-nback_events.tsv,sub-Vpn*_task-nback_events.json}
     └── nirs/{sub-Vpn*_task-nback_nirs.snirf,sub-Vpn*_task-nback_nirs.json,sub-Vpn*_task-nback_channels.tsv,sub-Vpn*_task-nback_events.tsv,sub-Vpn*_task-nback_events.json,sub-Vpn*_coordsystem.json,sub-Vpn*_optodes.tsv}

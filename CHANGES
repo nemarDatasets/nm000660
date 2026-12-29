@@ -1,4 +1,5 @@
 1.0.23	2026-12-21
+  - Marked S2_D5 in sub-Vpn16 bad at both wavelengths (practically no light). README: source and licence section filled, sourcedata/ removed from the layout, SNIRF channel count corrected, section on fNIRS channel quality added. No recording changed.
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Scrubbed internal processing infrastructure and private-copy wording from code documentation and generated text.
   - Renamed the conversion label map to participant_labels.tsv and removed scheduler fields from the neural report summary.
