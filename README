@@ -1,6 +1,6 @@
 # Multimethod data on mental workload in pilots
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25.
 
 This BIDS dataset contains the raw simultaneous EEG and fNIRS recordings from the OSF release “Multimethod data on mental workload in pilots” (Rankova, Carstengerdes and Hamann; https://doi.org/10.17605/OSF.IO/YXRKE). The associated paper is Hamann et al. (2026), https://doi.org/10.3389/fphys.2026.1893570.
 
@@ -8,16 +8,23 @@ This BIDS dataset contains the raw simultaneous EEG and fNIRS recordings from th
 
 There are 14 subjects and 0 sessions: `sub-Vpn01`, `02`, `03`, `04`, `05`, `06`, `08`, `11`, `14`, `16`, `17`, `18`, `19`, and `20`. The dataset contains 28 recordings total: 14 EEG BrainVision recordings (`.vhdr`, `.vmrk`, `.eeg`) and 14 fNIRS SNIRF recordings (`.snirf`), one EEG and one fNIRS recording per subject.
 
-Every EEG recording has 35 channels (32 `EEG` + 3 `MISC`) and a sampling rate of 500 Hz. Every fNIRS recording has 50 `NIRSCWAMPLITUDE` channels in `channels.tsv` and `*_nirs.json` (and 66 total channels in SNIRF, including auxiliary streams) at a sampling rate of 10.1725 Hz (10.17 Hz). Channel counts are stated by the per-recording `channels.tsv` files and sidecars.
+Every EEG recording has 35 channels (32 `EEG` + 3 `MISC`) and a sampling rate of 500 Hz. Every fNIRS recording has 50 `NIRSCWAMPLITUDE` channels in `channels.tsv` and `*_nirs.json` (the SNIRF files hold the same 50 and no auxiliary streams) at a sampling rate of 10.1725 Hz (10.17 Hz). Channel counts are stated by the per-recording `channels.tsv` files and sidecars.
 
 The task label is `nback`. EEG and fNIRS were recorded simultaneously during an adapted n-back task and an altitude-monitoring task in a flight simulator. The recordings are raw: no filtering, resampling, cropping, or signal scaling was applied. The source notes exclude block 1 of Vpn01 and block 6 of Vpn20 from analysis; the deposited recordings remain complete.
 
 ## Source and licence
 
+The source is the OSF project yxrke (https://doi.org/10.17605/OSF.IO/YXRKE), licensed CC-BY-4.0; see LICENSE. This copy contains its raw EEG and fNIRS recordings. The original archives and the eye-tracking, performance and subjective data of the project are not included; see the OSF record.
 
 ## Data notes
 
 The EEG BrainVision marker files retain marker positions and descriptions. Recording-date timestamps were removed from `New Segment` markers to avoid date leakage while preserving valid marker structure. The SNIRF recordings retain their recorded signals, time vectors, probe information, and stimulus groups. `participants.tsv` contains the participant information included in this release.
+
+## fNIRS channel quality
+
+In the fNIRS `channels.tsv` files, 17 of the 700 channel entries are marked `bad`, with the reason in `status_description`: 15 have a mean intensity below 0.001 V (2 in `sub-Vpn03`, 11 in `sub-Vpn14`, 2 in `sub-Vpn16`), and S2_D5 in `sub-Vpn16` gets practically no light at both wavelengths. S2_D5 stays below 0.1% of the typical light (the median over the channels of the recording) in 98.4% of the one-second windows, and no heartbeat is visible in its spectrum.
+
+S2_D7 in `sub-Vpn01` and S6_D3 in `sub-Vpn16` get less than 1% of the typical light in more than half of the windows, but a heartbeat is visible at both wavelengths. They are still marked `good`. Check them before computing HbO and HbR.
 
 ## Directory layout
 
